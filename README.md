@@ -1,5 +1,5 @@
 # Entreprenariat - Projet Cloud Étudiant / Université — SAÉ BUT Informatique
-> Projet à valider !
+> Projet à valider ! 
 
 ## 1. Objectifs du Projet & Cadre Entrepreneuriat
 
