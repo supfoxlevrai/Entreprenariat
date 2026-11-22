@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
-  <g stroke="#1E40AF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+  <g stroke="rgb(8, 35, 58)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
     
     <!-- Partie arrière du dossier avec l'onglet en haut à gauche -->
     <path d="M 64 416 V 128 A 24 24 0 0 1 88 104 H 184 L 220 144 H 368 A 24 24 0 0 1 392 168 V 224" />

@@ -1,0 +1,50 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 600 630"
+     width="600" height="630">
+
+  <defs>
+    <linearGradient id="couleurV" x1="0" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#517fa5"/>
+      <stop offset="0.42" stop-color="#5785a9"/>
+      <stop offset="1" stop-color="#4a779c"/>
+    </linearGradient>
+
+    <linearGradient id="ombreInterieure" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c243a" stop-opacity="0.98"/>
+      <stop offset="0.24" stop-color="#153953" stop-opacity="0.72"/>
+      <stop offset="0.75" stop-color="#234f73" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="flou" x="-30%" y="-30%"
+            width="160%" height="160%">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+
+    <filter id="ombreDouce" x="-30%" y="-30%"
+            width="160%" height="160%">
+      <feDropShadow dx="0" dy="-5" stdDeviation="7"
+                    flood-color="#0b283d"
+                    flood-opacity="0.38"/>
+    </filter>
+
+    <clipPath id="interieur">
+      <path d="M49 36 Q36 36 43 54 L263 567 Q282 613 304 613 Q325 613 346 568 L559 54 Q569 34 551 34 L454 34 Q437 34 428 56 L302 371 L181 56 Q173 36 155 36 Z"/>
+    </clipPath>
+  </defs>
+
+  <path d="M49 36 Q36 36 43 54 L263 567 Q282 613 304 613 Q325 613 346 568 L559 54 Q569 34 551 34 L454 34 Q437 34 428 56 L302 371 L181 56 Q173 36 155 36 Z"
+        fill="url(#couleurV)"
+        filter="url(#ombreDouce)"/>
+
+  <g clip-path="url(#interieur)">
+    <path d="M35 37 L159 37 Q174 37 185 59 L302 371 L431 57 Q443 35 454 35 L562 35"
+          fill="none"
+          stroke="url(#ombreInterieure)"
+          stroke-width="44"
+          stroke-linejoin="round"
+          stroke-linecap="round"
+          filter="url(#flou)"/>
+  </g>
+
+</svg>

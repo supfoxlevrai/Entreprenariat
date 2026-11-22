@@ -56,6 +56,22 @@ html{
 Classe
 */
 
+/*Logo*/
+
+
+
+
+.logo {
+    width: auto;
+    height: 120px;
+    max-width: 200px;
+    object-fit: contain;
+    display: block;
+    position: relative;
+    top: 15px;
+}
+
+
 /* barre de naviguation */
 nav{
     display: inline-flex;
@@ -85,11 +101,14 @@ nav .active{
     display: flex;
     align-items: center;
     justify-content: space-between;
+    height: 70px;
+    padding: 0 12px;
+    margin: 0;
+    box-sizing: border-box;
     font-size: 15px;
     position: relative;
     z-index: 10;
 }
-
 .options button {
     background-color: rgb(255, 255, 255);
     color: rgb(8, 35, 58);
@@ -492,7 +511,7 @@ Identifiants
     z-index: 2;
     justify-content: center;
     align-items: center;
-    gap: 8px;                  
+    gap: 8px;
     display: inline-flex;
     height: 50px;
     background-color: rgb(255, 255, 255);

@@ -12,7 +12,7 @@
 </head>
 <body>
 <div class="options click">
-    <button id="logo">LOGO</button>
+    <img src="assets/Logo_site.png" alt="Logo_site" class="logo" />
     <nav class="table">
     <a href="accueil.html">Accueil</a>
     <a href="fonctionnalite.html" >Fonctionnalités</a>
@@ -23,9 +23,8 @@
     <button id="premium">PREMIUM</button>
 </div>
 <div class="enveloppe">
-        <main class="contenu">
-
-        <section class="introduction">
+    <main class="contenu">
+        <div class="introduction">
             <h1>Centre d'aide <span>VCloud</span></h1>
 
             <p>
@@ -40,298 +39,47 @@
                 id="recherche"
                 placeholder="Rechercher une fonctionnalité..."
             >
-        </section>
-
-
-        <!-- PRESENTATION DES FONCTIONNALITES -->
-        <section class="aide-section">
-
-            <h2>Comment utiliser VCloud ?</h2>
-
-            <p class="description">
-                Découvrez les différentes fonctionnalités de votre espace de travail.
-            </p>
-
-
-            <!-- ACCUEIL -->
-            <details class="aide-card">
-                <summary>🏠 Accueil</summary>
-                <div class="explication">
-                    <h3>La page d'accueil</h3>
-                    <p>
-                        La page d'accueil vous permet d'accéder rapidement
-                        aux principales fonctionnalités de VCloud.
-                    </p>
-                    <ul>
-                        <li><strong>Rejoignez-nous / Connectez-vous :</strong>
-                            permet de créer un compte ou de vous connecter.</li>
-                        <li><strong>Premium :</strong>
-                            permet de consulter les différentes offres.</li>
-                        <li><strong>Navigation :</strong>
-                            permet de passer d'une page à une autre.</li>
-                    </ul>
-                </div>
-            </details>
-
-
-            <!-- PROFIL -->
-            <details class="aide-card">
-                <summary>👤 Profil utilisateur</summary>
-                <div class="explication">
-                    <h3>Votre espace personnel</h3>
-                    <p>
-                        Votre profil regroupe les informations relatives
-                        à votre compte utilisateur.
-                    </p>
-                    <ul>
-                        <li>Consulter votre nom et votre adresse e-mail.</li>
-                        <li>Identifier le compte actuellement connecté.</li>
-                        <li>Accéder à votre espace de travail personnel.</li>
-                    </ul>
-                </div>
-            </details>
-
-
-            <!-- FICHIERS -->
-            <details class="aide-card">
-                <summary>📁 Gestion des fichiers</summary>
-                <div class="explication">
-                    <h3>Organisez vos documents</h3>
-                    <p>
-                        VCloud vous permet de centraliser vos fichiers
-                        et de les organiser dans un seul espace.
-                    </p>
-                    <ul>
-                        <li>Créer et organiser des dossiers.</li>
-                        <li>Classer les documents par matière ou projet.</li>
-                        <li>Retrouver facilement vos fichiers.</li>
-                        <li>Centraliser vos documents de travail.</li>
-                    </ul>
-                </div>
-            </details>
-
-
-            <!-- FICHIERS RECENTS -->
-            <details class="aide-card">
-                <summary>🕒 Fichiers récents</summary>
-                <div class="explication">
-                    <h3>Retrouvez vos derniers fichiers</h3>
-                    <p>
-                        Cette rubrique vous permet de retrouver rapidement
-                        les documents que vous avez récemment utilisés.
-                    </p>
-                    <ul>
-                        <li>Consulter les derniers fichiers ouverts.</li>
-                        <li>Reprendre rapidement un travail.</li>
-                        <li>Éviter de parcourir tous vos dossiers.</li>
-                    </ul>
-                </div>
-            </details>
-
-
-            <!-- PHOTOS -->
-            <details class="aide-card">
-                <summary>🖼️ Galerie de photos</summary>
-                <div class="explication">
-                    <h3>Vos images au même endroit</h3>
-                    <p>
-                        La galerie permet de retrouver et de consulter
-                        les images stockées dans votre espace VCloud.
-                    </p>
-                    <ul>
-                        <li>Consulter vos images.</li>
-                        <li>Retrouver vos captures d'écran.</li>
-                        <li>Centraliser les illustrations de vos projets.</li>
-                    </ul>
-                </div>
-            </details>
-
-
-            <!-- CODE -->
-            <details class="aide-card">
-                <summary>💻 Aperçu du code</summary>
-                <div class="explication">
-                    <h3>Consultez vos projets informatiques</h3>
-                    <p>
-                        L'aperçu du code permet de visualiser le contenu
-                        de vos fichiers de programmation directement
-                        depuis votre espace de travail.
-                    </p>
-                    <ul>
-                        <li>Visualiser vos fichiers de code.</li>
-                        <li>Consulter vos travaux de développement.</li>
-                        <li>Retrouver vos projets informatiques.</li>
-                    </ul>
-                </div>
-            </details>
-
-
-            <!-- ACCESSIBILITE -->
-            <details class="aide-card">
-                <summary>📱 Accessibilité multiplateforme</summary>
-                <div class="explication">
-                    <h3>Travaillez où que vous soyez</h3>
-                    <p>
-                        VCloud est conçu pour faciliter l'accès à vos fichiers
-                        depuis différents appareils.
-                    </p>
-                    <ul>
-                        <li>Ordinateur.</li>
-                        <li>Téléphone portable.</li>
-                        <li>Tablette.</li>
-                    </ul>
-                    <p>
-                        Vous pouvez ainsi retrouver votre espace de travail
-                        depuis plusieurs appareils compatibles.
-                    </p>
-                </div>
-            </details>
-
-
-            <!-- SYNCHRONISATION -->
-            <details class="aide-card">
-                <summary>🔄 Sauvegarde et synchronisation</summary>
-                <div class="explication">
-                    <h3>Gardez vos fichiers à jour</h3>
-                    <p>
-                        La synchronisation permet de retrouver vos fichiers
-                        sur plusieurs appareils lorsque cette fonctionnalité
-                        est activée et configurée.
-                    </p>
-                    <ul>
-                        <li>Synchroniser vos documents.</li>
-                        <li>Retrouver vos fichiers sur plusieurs appareils.</li>
-                        <li>Profiter des sauvegardes automatisées selon votre offre.</li>
-                    </ul>
-                </div>
-            </details>
-
-
-            <!-- OFFRES -->
-            <details class="aide-card">
-                <summary>⭐ Les offres VCloud</summary>
-                <div class="explication">
-                    <h3>Choisissez votre formule</h3>
-
-                    <h4>Offre Freemium / Auto-hébergée – 0 €</h4>
-                    <ul>
-                        <li>Installation gratuite et open source.</li>
-                        <li>Hébergement personnel ou serveur local.</li>
-                        <li>Organisation des fichiers.</li>
-                        <li>Contrôle total des données.</li>
-                    </ul>
-
-                    <h4>Offre Campus / Pro – 10 à 30 € / mois</h4>
-                    <ul>
-                        <li>Hébergement géré.</li>
-                        <li>Maintenance incluse.</li>
-                        <li>Sauvegardes automatisées.</li>
-                        <li>Licence adaptée aux universités et associations.</li>
-                    </ul>
-                </div>
-            </details>
-
-
-            <!-- SECURITE -->
-            <details class="aide-card">
-                <summary>🔒 Sécurité</summary>
-                <div class="explication">
-                    <h3>Protégez vos données</h3>
-                    <p>
-                        La sécurité de vos informations est essentielle.
-                        Quelques bonnes pratiques permettent de mieux protéger
-                        votre compte.
-                    </p>
-                    <ul>
-                        <li>Utiliser un mot de passe sécurisé.</li>
-                        <li>Ne jamais communiquer vos identifiants.</li>
-                        <li>Se déconnecter sur un appareil partagé.</li>
-                        <li>Effectuer régulièrement des sauvegardes.</li>
-                    </ul>
-                </div>
-            </details>
-
-
-            <!-- CONNEXION -->
-            <details class="aide-card">
-                <summary>🔑 Connexion et création de compte</summary>
-                <div class="explication">
-                    <h3>Comment se connecter ?</h3>
-                    <ol>
-                        <li>Cliquez sur « Rejoignez-nous / Connectez-vous ».</li>
-                        <li>Saisissez votre adresse e-mail.</li>
-                        <li>Entrez votre mot de passe.</li>
-                        <li>Cliquez sur « Se connecter ».</li>
-                    </ol>
-
-                    <p>
-                        Si vous ne possédez pas encore de compte,
-                        cliquez sur « Créez un nouveau compte gratuitement ».
-                    </p>
-                </div>
-            </details>
-
-        </section>
-
-
-        <!-- CONTACT -->
-        <section class="contact">
-            <h2>Vous avez encore des questions ?</h2>
-            <p>
-                Vous n'avez pas trouvé la réponse à votre question ?
-                N'hésitez pas à contacter notre équipe pour obtenir
-                davantage d'informations.
-            </p>
-
-            <a href="mailto:support@vcloud.fr" class="contact-button">
-                Contacter le support
-            </a>
-        </section>
-
+        </div>
     </main>
-
-
-    <!-- PIED DE PAGE -->
-    <footer>
-        <p>© 2026 VCloud - Tous droits réservés.</p>
-        <p>Vos fichiers, vos projets, au même endroit.</p>
-    </footer>
-
-
-    <!-- JAVASCRIPT -->
-    <script>
-
-        // Ouvrir le logo
-        $("#logo").click(function() {
-            window.open("assets/logocloud.png", "_blank");
-        });
-
-
-        // Recherche dans les fonctionnalités
-        $("#recherche").on("input", function() {
-
-            let recherche = $(this).val().toLowerCase();
-
-            $(".aide-card").each(function() {
-
-                let contenu = $(this).text().toLowerCase();
-
-                if (contenu.includes(recherche)) {
-                    $(this).show();
-                } else {
-                    $(this).hide();
-                }
-
-            });
-
-        });
-
-
-        // Navigation vers les offres
-        $("#premium").click(function() {
-            window.location.href = "accueil.html";
-        });
-
-    </script>
-
+    <div>
+        <h2>Quel est l'objet de votre demande ?</h2>
+    </div>
+<div class="trois_cadre click">
+    <div class="encadre">
+        <img src="assets/classeur.svg" alt="classeur" width="40" height="40"/>
+        <div class="texte">
+            <p class="encadre_gras">Votre compte</p>
+        </div>
+    </div>
+    <div class="encadre">
+        <img src="assets/pc_mobile.svg" alt="pc_mobile" width="40" height="40"/>
+        <div class="texte">
+            <p class="encadre_gras">Les fonctionnalités</p>
+        </div>
+    </div>
+    <div class="encadre">
+        <img src="assets/actualisation.svg" alt="actualisation" width="40" height="40" id="icon_actualisation"/>
+        <div class="texte">
+            <p class="encadre_gras">Sécurité</p>
+        </div>
+    </div>
+    <div class="encadre">
+        <img src="assets/actualisation.svg" alt="actualisation" width="40" height="40" id="icon_actualisation"/>
+        <div class="texte">
+            <p class="encadre_gras">Premium</p>
+        </div>
+    </div>
+    <div class="encadre">
+        <img src="assets/pc_mobile.svg" alt="pc_mobile" width="40" height="40"/>
+        <div class="texte">
+            <p class="encadre_gras"><br></p>
+        </div>
+    </div>
+    <div class="encadre">
+        <img src="assets/pc_mobile.svg" alt="pc_mobile" width="40" height="40"/>
+        <div class="texte">
+            <p class="encadre_gras">Accessible partout <br></p>
+        </div>
+    </div>
+</div>
 </body>

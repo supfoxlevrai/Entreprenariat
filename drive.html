@@ -1,51 +1,131 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<title> Drive </title>
-<link rel="stylesheet" href="drive.css">
+    <title> Drive </title>
+    <link rel="stylesheet" href="drive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 </head>
 <body>
-
-
-    <table>
-    <tr>
-        <th scope="col">Nom</th>
-        <th scope="col">Type</th>
-        <th scope="col">Taille</th>
-        <th scope="col">Date</th>
-        <th scope="col">Partagé</th>
-    </tr>
-    <tr>
-        <td>Test</td>
-        <td>Test</td>
-        <td>Test</td>
-        <td>Test</td>
-        <td>Test</td>
-    </tr>
-    <tr>
-        <td>Test</td>
-        <td>Test</td>
-        <td>Test</td>
-        <td>Test</td>
-        <td>Test</td>
-    </tr>
-</table>
-
-
+    <header>
+        <a href="javascript:decalage('fonctionnalite.html')"><img id="logo" src="assets/Logo_site.png" alt="logo" width="200" height="120"></a>
+        <img id="photo-profil" src="assets/icone_pdp.jpg" alt="photo de profil" width="60" height="60">
+    </header>
+        <div id="barre-de-recherche">
+            <div id="barre">
+                <img src="assets/loupe.svg" alt="loupe de recherche" width="30" height="30">
+                <div id="barre-recherche">
+                    <input type="search" placeholder="Rechercher dans le drive">
+                </div>
+            </div>
+        </div>
+    <main>
+        <aside>
+            <button>
+                <img id="telecharger" src="assets/telecharger.svg" alt="telecharger logo" width="64" height="64">
+            </button>
+            <button>
+                <img id="poubelle" src="assets/poubelle.svg" alt="poubelle logo" width="64" height="64">
+            </button>
+        </aside>
+        <section>
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Nom</th>
+                        <th scope="col">Type</th>
+                        <th scope="col">Taille</th>
+                        <th scope="col">Date</th>
+                        <th scope="col">Partagé</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Test</td>
+                        <td>Test</td>
+                        <td>Test</td>
+                        <td>Test</td>
+                        <td>Test</td>
+                    </tr>
+                    <tr>
+                        <td>Test</td>
+                        <td>Test</td>
+                        <td>Test</td>
+                        <td>Test</td>
+                        <td>Test</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
 <script>
-    
- const fichiers = document.querySelectorAll("tr:has(td)");
+const tbody = document.querySelector("tbody");
 
-    fichiers.forEach(function (ligne) {
+tbody.addEventListener("click", (event)=>{
 
-        ligne.onclick = function(){
-            fichiers.forEach(function(fichier){
-                fichier.classList.remove("selectionnee");
-            });
+    if(event.target.closest("tbody tr") == null) return;
 
-            ligne.classList.add("selectionnee");
-        };
+    let td = event.target.closest("tbody tr");
+
+    Array.from(tbody.children).forEach((td) => {
+        td.classList.remove("selectionnee");
     });
+
+    td.classList.add("selectionnee");
+
+})
+    
+
+const $btnTelecharger = $('#telecharger');
+$btnTelecharger.on('click', ()=>{
+
+    let $tdNom = $('<td>NomTest</td>');
+    let $tdType = $('<td>TypeTest</td>');
+    let $tdTaille = $('<td>TailleTest</td>');
+    let $tdDate = $('<td>DateTest</td>');
+    let $tdPartage = $('<td>PartageTest</td>');
+     
+    let $trNvFichier = $('<tr></tr>');  
+    $trNvFichier.append($tdNom, $tdType, $tdDate, $tdTaille, $tdDate, $tdPartage);
+
+   $('tbody').append($trNvFichier);
+})
+
+const $btnSupprimer = $("#poubelle");
+$btnSupprimer.on('click', ()=>{
+    $(".selectionnee").remove();
+})
+
+const $input = $('input') 
+//AJOUTER LE FILTRAGE...
+$input.on('input', function(){
+    let txt = $(this).val();
+
+    if(txt.trim() == ""){
+        Array.from(tbody.children).forEach((td) => {
+            td.style.display = ''; 
+        });
+    }
+    else{
+       Array.from(tbody.children).forEach((td) => {
+            td.style.display = 'hidden'; 
+        });
+    }
+    
+})
+
+
+let logo = document.querySelector("#logo");
+    function decalage(URL) {
+        logo.style.transform = "translateX(-250px)";
+
+        setTimeout(function() {
+            window.location = URL;
+        }, 1000);
+    }
+
 
 </script>
 

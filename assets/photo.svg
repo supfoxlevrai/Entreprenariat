@@ -1,0 +1,48 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="100"
+     height="100"
+     viewBox="0 0 1200 1200"
+     fill="none">
+
+    <!-- Image arrière -->
+    <path
+        d="M264 206 H787 C851 206 900 258 900 319
+           H435 C338 319 262 397 262 494
+           V825 C199 825 150 774 150 711
+           V321 C150 258 201 206 264 206Z"
+        fill="rgb(8, 35, 58)"
+    />
+
+    <!-- Parties transparentes -->
+    <defs>
+        <mask id="galerie">
+            <rect x="318" y="375"
+                  width="751" height="619"
+                  rx="116" fill="white"/>
+
+            <circle cx="553" cy="610"
+                    r="65" fill="black"/>
+
+            <path
+                d="M394 851 L482 772
+                   Q528 737 569 775
+                   L629 814 L764 689
+                   Q800 659 844 697
+                   L994 827 V879
+                   Q994 918 954 918
+                   H431 Q394 918 394 880 Z"
+                fill="black"
+            />
+        </mask>
+    </defs>
+
+    <!-- Image avant -->
+    <rect x="318" y="375"
+          width="751" height="619"
+          rx="116"
+          fill="rgb(8, 35, 58)"
+          mask="url(#galerie)"
+    />
+
+</svg>

@@ -12,9 +12,9 @@
 </head>
 <body>
 <div class="options click">
-    <button id="logo">LOGO</button>
+    <img src="assets/Logo_site.png" alt="Logo_site" class="logo" />
     <nav class="table">
-    <a href="accueil.html"  >Accueil</a>
+    <a href="accueil.html">Accueil</a>
     <a  class="active" >Fonctionnalités</a>
     <a href="https://support.microsoft.com/fr-fr/onedrive/how-onedrive-safeguards-your-data-in-the-cloud"  id="securite">Sécurité</a>
     <a href="aide.html" id="aide">Aide</a>
@@ -26,10 +26,13 @@
 <div class="enveloppe">
 <div class="bloc-profil un">
     <div class="profil">
-        <img class="photo-profil" src="assets/K.png" alt="Photo de Profil" width="100" height="100">
+        <div class="conteneur">
+            <img class="lettreV" src="assets/icone_V.svg" alt="">
+        </div>
+        <img class="photo-profil" src="assets/icone_pdp.jpg" alt="Photo de Profil" width="100" height="100">
         <div class="Textes">
-            <p class="NomPrenom"> Test </p>
-            <p class="mail"> Test@gmail.com </p>
+            <p class="NomPrenom">Test</p>
+            <p class="mail">Test@gmail.com</p>
         </div>
     </div>
 </div>
@@ -37,8 +40,8 @@
 <div class="fichierRecent deux">
     <div class="fichiers">
         <div class="bandeHorizontale">
-            <p>bloc fichiers recents</p>
-            <img class="photo-profil" src="assets/dossiers.svg" alt="Photo de Profil" width="100" height="100">
+            <p> Fichiers récents</p>
+            <img id="dossier_logo" class="dossier" src="assets/dossiers.svg" alt="dossier" width="100" height="100">
         </div>
     </div>
 </div>
@@ -46,19 +49,33 @@
 
 <div class="bloc-photos trois">
     <div class="photos">
-        <img class="photo-profil" src="assets/blabla.png" alt="Photo de Profil" width="100" height="100">   // nombres d'images a mettre
+        <div class="titrePhotos">
+        <img class="photo" src="assets/photo.svg" alt="Photo" width="60" height="60">
+        <p>Photos</p></div>
     </div>
 </div>
 
 <div class="bloc-code quatre">
+    
     <div class="code">
-        bloc apercu code
+        <div class="titreCode">
+        <p>Apercu code</p>
+        <img id="icone_code" class="icone_code" src="assets/icone_code.svg" alt="code" width="50" height="50">
+    </div>
     </div>
 </div>
 
 <div >
 
-</div>
-</div>
+    </div>
+    </div>
+
+    <script>
+        $("#dossier_logo").on('click', function(){
+            window.location.href = "drive.html";
+        })
+
+        
+    </script>
 
 </body>

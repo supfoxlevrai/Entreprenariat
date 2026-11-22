@@ -7,6 +7,17 @@ html{
     font-family: "Archivo Black", sans-serif;
     min-height: 100%;
 }
+/*Logo*/
+
+.logo {
+    width: auto;
+    height: 120px;
+    max-width: 200px;
+    object-fit: contain;
+    display: block;
+    position: relative;
+    top: 15px;
+}
 
 /*Organisation des blocs*/
 
@@ -66,7 +77,13 @@ nav .active{
     display: flex;
     align-items: center;
     justify-content: space-between;
+    height: 70px;
+    padding: 0 12px;
+    margin: 0;
+    box-sizing: border-box;
     font-size: 15px;
+    position: relative;
+    z-index: 10;
 }
 
 .options button {
@@ -97,9 +114,12 @@ nav .active{
     background-color: rgba(49, 98, 141, 0.267);
     border-radius: 22px;
     box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    position: relative;
+    overflow: hidden;
 }
 
 .photo-profil {
+    margin-top: 35%;
     width: 100px;
     height: 100px;
     border-radius: 50%;
@@ -115,13 +135,19 @@ nav .active{
 }
 
 .NomPrenom {
+    position: relative;
+    font-size: 40px;
+    top: 100%;
     margin: 0 0 8px;
     font-weight: bold;
 }
 
 .mail {
+    position: relative;
+    font-size: 20px;
+    top: 100%;
     margin: 0;
-    font-size: 12px;
+
 }
 
 .photos {
@@ -156,6 +182,14 @@ nav .active{
     border-radius: 0;
 }
 
+#dossier_logo{
+    transition: transform 0.3s ease-in-out;
+}
+#dossier_logo:hover{
+    cursor: pointer;
+    transform: scale(1.51);
+}
+
 .code {
     display: flex;
     flex-direction: column;
@@ -173,4 +207,77 @@ nav .active{
     display: grid;
     min-width: 0;
     min-height: 0;
+}
+.un:hover, .deux:hover, .trois:hover, .quatre:hover {
+    cursor: pointer;
+    transform: scale(1.015);
+    transition: all 0.25s ease-in-out;
+}
+
+/* bande titre */
+
+.bandeHorizontale{
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 95%;
+    background-color: aliceblue;
+    padding: 0px 20px;
+    border-radius: 20px;
+}
+
+.titreCode{
+
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 96.8%;
+    background-color: aliceblue;
+    padding: 0px 18px;
+    border-radius: 20px;
+
+
+}
+
+.titrePhotos{
+
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 5%;
+    width: 85%;
+    background-color: aliceblue;
+    padding: 0px 18px;
+    border-radius: 20px;
+
+}
+
+/* Lettre V */
+.conteneur {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.lettreV {
+    position: absolute;
+    width: 100%;
+    height: auto;
+    top: 2%;
+    right: 15%;
+}
+
+
+
+.photo-profil,
+.NomPrenom,
+.mail {
+    position: relative;
+    z-index: 1;
 }

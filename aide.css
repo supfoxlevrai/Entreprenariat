@@ -1,23 +1,44 @@
 
-
-html{
+html {
     background: linear-gradient(
-        to bottom,rgba(49, 98, 141, 0.79),white);
+        to bottom, rgba(49, 98, 141, 0.79), white
+    );
     color: rgb(8, 35, 58);
     user-select: none;
     font-family: "Archivo Black", sans-serif;
     min-height: 100%;
-    scrollbar-gutter: stable;
+
+}
+
+/*Logo*/
+
+.logo {
+    width: auto;
+    height: 120px;
+    max-width: 200px;
+    object-fit: contain;
+    display: block;
+    position: relative;
+    top: 15px;
+}
+
+
+body {
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 /* barre de naviguation */
-nav{
+
+nav {
     display: inline-flex;
     align-items: center;
     gap: 20px;
 }
 
-nav a{
+nav a {
     padding: 10px 20px;
     color: aliceblue;
     border-radius: 25px;
@@ -25,20 +46,25 @@ nav a{
     text-decoration: none;
 }
 
-nav a:hover{
+nav a:hover {
     background-color: rgba(255, 255, 255, 0.2);
     cursor: pointer;
 }
 
-nav .active{
+nav .active {
     background-color: rgba(255, 255, 255, 0.3);
 }
 
 /* Elements de la page principale */
+
 .options {
     display: flex;
     align-items: center;
     justify-content: space-between;
+    height: 70px;
+    padding: 0 12px;
+    margin: 0;
+    box-sizing: border-box;
     font-size: 15px;
     position: relative;
     z-index: 10;
@@ -60,6 +86,7 @@ nav .active{
     background-color: rgba(231, 224, 224, 0.5);
     color: aliceblue;
 }
+
 .enveloppe {
     display: flex;
     flex-direction: column;
@@ -67,22 +94,21 @@ nav .active{
     gap: 15px;
 
     box-sizing: border-box;
-    width: auto;       
-    min-height: 460px;  
+    width: auto;
+    flex: 1;
     padding: 20px;
 
-    border-radius: 22px;
-    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
 }
+
 .contenu {
     max-width: 1000px;
-    margin: 60px auto;
+    margin: 25px auto;
     padding: 0 25px;
 }
 
 .introduction {
     text-align: center;
-    margin-bottom: 65px;
+    margin-bottom: 2px;
 }
 
 .introduction h1 {
@@ -108,7 +134,7 @@ nav .active{
     max-width: 550px;
     padding: 16px 20px;
     border: 1px solid #ddd;
-    border-radius: 10px;
+    border-radius: 90px;
     font-size: 15px;
     outline: none;
 }
@@ -117,159 +143,51 @@ nav .active{
     border-color: black;
 }
 
-/* SECTIONS */
-
-.aide-section h2 {
-    font-size: 27px;
-    margin-bottom: 12px;
+.trois_cadre {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
 }
 
-.description {
-    color: #000;
-    margin-bottom: 30px;
+.encadre {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: rgba(49, 98, 141, 0.267);
+    margin: 0;
+    padding: 25px;
+    border-radius: 90px;
+    width: 300px;
+    min-height: 50px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    border: 2px solid transparent;
+    transition: background-color 0.3s ease-in-out, border-color 0.3s ease-in-out, transform 0.3s ease-in-out;
 }
 
-/* CARTES D'AIDE */
-
-.aide-card {
-    background: white;
-    margin-bottom: 15px;
-    border-radius: 12px;
-    border: 1px solid #e8e8e8;
-    overflow: hidden;
-    transition: 0.2s;
-}
-
-.aide-card:hover {
-    border-color: #aaa;
-}
-
-.aide-card summary {
-    padding: 22px;
-    font-size: 17px;
-    font-weight: bold;
+.encadre:hover {
+    background-color: rgba(25, 62, 95, 0.45);
+    border-color: rgba(255, 255, 255, 0.45);
+    transform: scale(1.11);
     cursor: pointer;
-    list-style: none;
 }
 
-.aide-card summary::-webkit-details-marker {
-    display: none;
+.texte {
+    display: flex;
+    flex-direction: column;
+    color: aliceblue;
 }
 
-.aide-card summary::after {
-    content: "+";
-    float: right;
-    font-size: 22px;
-}
-
-.aide-card[open] summary::after {
-    content: "−";
-}
-
-.explication {
-    padding: 5px 25px 25px;
-    border-top: 1px solid #eee;
-    line-height: 1.8;
-    color: #555;
-}
-
-.explication h3 {
-    color: #222;
-    margin: 15px 0;
-}
-
-.explication h4 {
-    color: #222;
-    margin-top: 20px;
-}
-
-.explication ul,
-.explication ol {
-    padding-left: 25px;
-    margin: 12px 0;
-}
-
-/* CONTACT */
-
-.contact {
-    text-align: center;
-    background: white;
-    border-radius: 15px;
-    padding: 45px 25px;
-    margin-top: 70px;
-}
-
-.contact h2 {
-    margin-bottom: 15px;
-}
-
-.contact p {
-    color: #777;
-    line-height: 1.7;
-    margin-bottom: 25px;
-}
-
-.contact-button {
-    display: inline-block;
-    background: black;
-    color: white;
-    text-decoration: none;
-    padding: 14px 25px;
-    border-radius: 8px;
+.encadre_gras {
     font-weight: bold;
+    font-size: 18px;
 }
 
-.contact-button:hover {
-    background: #444;
-}
-
-/* FOOTER */
-
-footer {
-    text-align: center;
-    padding: 30px;
-    background: white;
-    color: #777;
-    line-height: 1.8;
-    margin-top: 60px;
-}
-
-/* RESPONSIVE */
-
-@media screen and (max-width: 700px) {
-
-    .options {
-        padding: 15px;
-        height: auto;
-        flex-wrap: wrap;
-        gap: 20px;
-    }
-
-    .table {
-        order: 3;
-        width: 100%;
-        justify-content: center;
-        gap: 15px;
-        flex-wrap: wrap;
-    }
-
-    .table a {
-        font-size: 13px;
-    }
-
-    .introduction h1 {
-        font-size: 30px;
-    }
-
-    #recherche {
-        width: 100%;
-    }
-
-    .contenu {
-        margin: 35px auto;
-    }
-
-    .aide-card summary {
-        font-size: 15px;
-    }
+.encadre img {
+    padding: 15px;
+    border-radius: 15px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border: 2px solid rgba(255, 255, 255, 0.4);
 }
