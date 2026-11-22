@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <!-- Boîte 1 -->
+  <rect x="40" y="42" width="122" height="428" rx="20" stroke="aliceblue" stroke-width="20"/>
+  <line x1="76" y1="92" x2="126" y2="92" stroke="aliceblue" stroke-width="18" stroke-linecap="round"/>
+  <line x1="76" y1="128" x2="126" y2="128" stroke="aliceblue" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="101" cy="290" r="26" stroke="aliceblue" stroke-width="16"/>
+  <!-- Boîte 2 -->
+  <rect x="176" y="42" width="122" height="428" rx="20" stroke="aliceblue" stroke-width="20"/>
+  <line x1="212" y1="92" x2="262" y2="92" stroke="aliceblue" stroke-width="18" stroke-linecap="round"/>
+  <line x1="212" y1="128" x2="262" y2="128" stroke="aliceblue" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="237" cy="290" r="26" stroke="aliceblue" stroke-width="16"/>
+  <!-- Boîte 3 (inclinée) -->
+  <g transform="rotate(10 375 256)">
+    <rect x="322" y="48" width="118" height="420" rx="20" stroke="aliceblue" stroke-width="20"/>
+    <line x1="356" y1="96" x2="404" y2="96" stroke="aliceblue" stroke-width="18" stroke-linecap="round"/>
+    <line x1="356" y1="132" x2="404" y2="132" stroke="aliceblue" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="381" cy="292" r="24" stroke="aliceblue" stroke-width="16"/>
+  </g>
+</svg>

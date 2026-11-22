@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<title> Drive </title>
+<link rel="stylesheet" href="drive.css">
+</head>
+<body>
+
+
+    <table>
+    <tr>
+        <th scope="col">Nom</th>
+        <th scope="col">Type</th>
+        <th scope="col">Taille</th>
+        <th scope="col">Date</th>
+        <th scope="col">Partagé</th>
+    </tr>
+    <tr>
+        <td>Test</td>
+        <td>Test</td>
+        <td>Test</td>
+        <td>Test</td>
+        <td>Test</td>
+    </tr>
+    <tr>
+        <td>Test</td>
+        <td>Test</td>
+        <td>Test</td>
+        <td>Test</td>
+        <td>Test</td>
+    </tr>
+</table>
+
+
+<script>
+    
+ const fichiers = document.querySelectorAll("tr:has(td)");
+
+    fichiers.forEach(function (ligne) {
+
+        ligne.onclick = function(){
+            fichiers.forEach(function(fichier){
+                fichier.classList.remove("selectionnee");
+            });
+
+            ligne.classList.add("selectionnee");
+        };
+    });
+
+</script>
+
+
+
+</body>

@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Vcloud </title>
+    <link rel="stylesheet" href="accueil.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+<div class="options click">
+    <button id="logo">LOGO</button>
+    <nav class="table">
+    <a class="active">Accueil</a>
+    <a href="fonctionnalite.html" >Fonctionnalités</a>
+    <a href="https://support.microsoft.com/fr-fr/onedrive/how-onedrive-safeguards-your-data-in-the-cloud"id="securite">Sécurité</a>
+    <a href="aide.html" id="aide">Aide</a>
+    <!--LIEN HREF TEMPORAIRE-->
+    </nav>
+    <button id="premium">PREMIUM</button>
+</div>
+<div class="accueil click">
+    <h1 id="titre">VCLOUD</h1>
+    
+    <br>
+    <a href="#" class="bouton" id="rejoindre">
+        <img src="assets/nuage_noir.svg" alt="nuage_noir" width="30" height="30" />
+        <span id="separator"></span> Rejoignez-nous / Connectez-vous
+        <img src="assets/fleche-vers-la-droite.svg" alt="fleche" width="30" height="30" />
+    </a>
+</div>
+<div class="trois_cadre click">
+    <div class="encadre">
+        <img src="assets/classeur.svg" alt="classeur" width="40" height="40"/>
+        <div class="texte">
+            <p class="encadre_gras">vos fichiers et projets <br> même endroit</p>
+            <p class="encadre_normal">Centralisez vos documents, <br>projets et outils de développement.</p>
+        </div>
+    </div>
+    <div class="encadre">
+        <img src="assets/pc_mobile.svg" alt="pc_mobile" width="40" height="40"/>
+        <div class="texte">
+            <p class="encadre_gras">Accessible partout <br></p>
+            <p class="encadre_normal">Travaillez sur vos projets ou que vous<br>soyez, depuis n'importe quel appareil.</p>
+        </div>
+    </div>
+    <div class="encadre">
+        <img src="assets/actualisation.svg" alt="actualisation" width="40" height="40" id="icon_actualisation"/>
+        <div class="texte">
+            <p class="encadre_gras">Une progression continue <br></p>
+            <p class="encadre_normal">Retrouvez vos travaux et continuez <br>sans rien perdre, sur tous vos appareils.</p>
+        </div>
+    </div>
+</div>
+<div class="offre">
+    <button type="button" id="boutonfermer">✕</button>
+    <h1> Nos offres adaptées à vos besoins</h1>
+    <p class="offredesprincipale">Choisissez l'offre qui correspond à vos besoins de développement</p>
+    <div class="listeOffres">
+    <div class="freemium">
+        <h2> Offre freemium / Auto-hébergée</h2>
+        <p class="offredes"> Pour les étudiants et passionnés de liberté technique</p>
+        <p class="prix"> 0 €</p>
+        <ul>
+                <li>Installation gratuite et open source</li>
+                <li>Hébergement sur une machine personnelle ou un serveur local</li>
+                <li>Organisation des fichiers par matière et par TP</li>
+                <li>Éditeur de code intégré</li>
+                <li>Contrôle total des données</li>
+        </ul>
+        <button class="boutonfreemium" disabled> Offre gratuite</button>
+    </div>
+    <div class="campus">
+            <h2>Offre Campus / Pro</h2>
+            <p class="offredes"> Destinée aux associations et structures universitaires</p>
+            <p class="prix">10 - 30 € / mois*</p>
+            <ul>
+                <li>Toutes les fonctionnalités de base</li>
+                <li>Hébergement géré</li>
+                <li>Maintenance incluse</li>
+                <li>Sauvegardes automatisées</li>
+                <li>Licence adaptée aux universités et IUT</li>
+            </ul>
+            <button class="boutoncampus"> Offre Pro</button>
+</div>
+</div>
+<p class="precisionPrix">
+    * Le prix varie selon la taille de l’association.
+    Pour les établissements, le paiement se fait à l’année.
+</p>
+</div>
+
+
+<div class="page_login" id="loginModal">
+    <button type="button" id="fermer" aria-label="Fermer la fenêtre de connexion">✕</button>
+
+    <div class="login-header">
+        <h2>Connexion à votre compte</h2>
+        <p class="login-subtitle">
+            Ou <a href="#" class="link" id="createAccountLink">créez un nouveau compte gratuitement</a>
+        </p>
+    </div>
+
+    <form class="questionnaire" id="loginForm" novalidate>
+        <div class="question">
+            <label for="email">Adresse mail :</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                placeholder="nom.prenom@exemple.com"
+                required
+            >
+            <span id="mail-check" role="alert" aria-live="polite"></span>
+        </div>
+
+        <div class="question">
+            <label for="password">Mot de passe :</label>
+            <input
+                type="password"
+                id="password"
+                name="password"
+                autocomplete="current-password"
+                placeholder="Mot de passe"
+                required
+            >
+            <span id="mdp-check" role="alert" aria-live="polite"></span>
+        </div>
+
+        <div class="checkbox-container">
+            <label for="souvenir" class="checkbox-label">
+                <input
+                    type="checkbox"
+                    id="souvenir"
+                    name="souvenir"
+                >
+                <span>Se souvenir de moi</span>
+            </label>
+            <a href="#" class="link" id="forgotPasswordLink">Mot de passe oublié ?</a>
+        </div>
+
+        <div class="submit-container">
+            <button type="submit" class="btn-submit">Se connecter</button>
+        </div>
+    </form>
+
+    <div class="social_login">
+    <p class="social-title">Ou continuer avec</p>
+        <div class="social_button">
+            <button type="button" id="googleLogin">
+                <img src="assets/google.png" alt="Google">
+                <span>Google</span>
+            </button>
+            <button type="button" id="appleLogin">
+                <img src="assets/apple.png" alt="Apple">
+                <span>Apple</span>
+            </button>
+        </div>
+    </div>
+</div>
+
+<div class="overlay" id="loginOverlay"></div>
+<script src="easter_egg.js"></script>
+<script>
+
+
+    
+
+$(document).ready(function() {
+
+    $("#premium").click(()=>{
+        $(".click").css("opacity", "0");
+        setTimeout(function() {
+            $(".click").css("display", "none");
+        }, 400);
+
+        $(".overlay").css("display", "block");
+        $(".offre").css("display", "block");
+
+        setTimeout(()=>{
+            $(".overlay").css("opacity", "1");
+            $(".offre").css("opacity", "1");
+        })
+        
+
+    });
+
+    $("#boutonfermer").click(()=>{
+
+        $(".offre").css("opacity", "0");
+        $(".overlay").css("opacity", "0");
+
+        setTimeout(function() {
+
+            $(".offre").css("display", "none");
+            $(".overlay").css("display", "none");
+
+            $(".click").css("display", "");
+
+            setTimeout(function() {
+                $(".click").css("opacity", "1");
+            }, 10);
+
+        }, 100);
+
+    });
+        
+    $("#logo").click(()=>{
+        window.open("assets/logocloud.png", "_blank");
+    });
+
+
+    //Bouton formulaire "Rejoigner nous"
+    $("#rejoindre").click(function() {
+        $(".click").css("opacity", "0");
+
+        setTimeout(function() {
+            $(".click").css("display", "none");
+        }, 400);
+
+        $(".overlay").css("display", "block");
+        $(".page_login").css("display", "block");
+
+        setTimeout(function() {
+            $(".page_login").css("opacity", "1");
+            $(".overlay").css("opacity", "1");
+        }, 50);
+    });
+
+$("#fermer").click(function() {
+
+    $(".page_login").css("opacity", "0");
+    $(".overlay").css("opacity", "0");
+
+    setTimeout(function() {
+
+        $(".page_login").css("display", "none");
+        $(".overlay").css("display", "none");
+
+        $(".click").css("display", "");
+
+        setTimeout(function() {
+            $(".click").css("opacity", "1");
+        }, 50);
+
+    }, 400);
+
+});
+});
+
+function verifierMail() {
+    let mail = $("#email").val();
+    let formatMail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (formatMail.test(mail) && $("#email")[0].validity.valid) {
+        $("#email").removeClass("erreur");
+        $("#mail-check").text("");
+    } else {
+        $("#email").addClass("erreur");
+        $("#mail-check").text("Adresse e-mail invalide");
+    }
+}
+
+function verifierMdp() {
+    let mdp = $("#password").val();
+
+    if (mdp.length >= 8 && mdp.length <= 200) {
+        $("#password").removeClass("erreur");
+        $("#mdp-check").text("");
+    } else {
+        $("#password").addClass("erreur");
+        $("#mdp-check").text("Les mots de passe doivent contenir entre 8 et 200 caractères.");
+    }
+}
+
+
+$("#email").on("input", verifierMail);
+$("#password").on("input", verifierMdp);
+
+$(".page_login .questionnaire").prop("noValidate", true);
+
+$(".page_login .questionnaire").on("submit", function (event) {
+    event.preventDefault();
+    verifierMail();
+    verifierMdp();
+});
+
+
+</script>
+
+</body>
+
+
+

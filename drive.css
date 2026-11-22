@@ -1,0 +1,69 @@
+html{
+    background: linear-gradient(
+        to bottom,rgba(49, 98, 141, 0.79),white);
+    color: rgb(8, 35, 58);
+    user-select: none;
+    font-family: "Archivo Black", sans-serif;
+    min-height: 100%;
+}
+
+
+table {
+    width: 100%;
+    margin: 24px auto;
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+th, td {
+    box-sizing: border-box;
+    text-align: left;
+    padding: 12px 0;
+    overflow-wrap: anywhere;
+}
+
+tr:hover td {
+    background-color: #dce2ea;
+}
+
+th:nth-child(1) { 
+    width: 60%; 
+}
+th:nth-child(2) { 
+    width: 10%; 
+} 
+th:nth-child(3) { 
+    width: 10%; 
+} 
+th:nth-child(4) { 
+    width: 10%; 
+} 
+th:nth-child(5) { 
+    width: 10%; 
+}
+
+tr:has(td):hover {
+    background-color: rgb(142 142 147 / 40%);
+    clip-path: inset(0 round 12px);
+    cursor: pointer;
+}
+
+tr.selectionnee,
+tr.selectionnee:hover {
+    background-color: #64d2ff;
+    color: #08233a;
+    clip-path: inset(0 round 12px);
+}
+
+tr:has(td):not(.selectionnee):hover {
+    background-color: rgb(142 142 147 / 40%);
+    clip-path: inset(0 round 12px);
+    cursor: pointer;
+}
+
+tr.selectionnee {
+    background-color: #64d2ff;
+    color: #08233a;
+    clip-path: inset(0 round 12px);
+    cursor: pointer;
+}
