@@ -1,0 +1,164 @@
+html{
+    background: linear-gradient(
+        to bottom,rgba(49, 98, 141, 0.79),white);
+    color: rgb(8, 35, 58);
+    user-select: none;
+    font-family: "Archivo Black", sans-serif;
+    min-height: 100%;
+}
+/*Bloc des titres */
+.blocPrincipal{
+    background-color: #CDE3F3;
+    height: 900px;
+    border-radius: 20px;
+}
+
+.blocTitre{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 2%;
+    padding: 1%;
+}
+.Titredes {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 0;
+}
+
+.Titredes h1{
+    margin: 0;
+}
+.Titredes p {
+    margin: 0;
+    color: #6686A6;
+}
+
+.boutons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto;
+    margin-right: 2%;
+}
+
+#executer{
+    background-color: #6189ac;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 14%;
+    cursor: pointer;
+    font-family: "Archivo Black", sans-serif;
+    transition: all 0.3s ease-in-out;
+    
+}
+
+#executer:hover{
+    background-color: #1f4d75;
+}
+
+.options{
+    width: 52px;
+    height: 52px;
+    border: none;
+    border-radius: 16px;
+    background-color: rgba(255, 255, 255, 0.85);
+    color: rgb(8, 35, 58);
+    font-size: 28px;
+    font-weight: bold;
+    line-height: 1;
+    cursor: pointer;
+    transition: all 0.25s ease-in-out;
+    box-shadow: 0 6px 14px rgba(8, 35, 58, 0.12);
+    padding: 10%;
+
+}
+
+.options:hover{
+    background-color: white;
+    transform: scale(1.05);
+}
+
+#dossier{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    color: rgb(8, 35, 58);
+    gap: 2px;
+    background-color:#ffffffe0 ;
+    border: none;
+    border-radius: 15px;
+    padding: 1%;
+    cursor: pointer;
+    font-family: "Archivo Black", sans-serif;
+    transition: all 0.3s ease-in-out;
+}
+#dossier i {
+    padding-left: 5px;
+
+}
+/* Bloc d'édition */
+
+.blocEdition{
+
+    display: grid;
+    grid-template-columns: 27% 73%;
+    height: 650px;
+    margin: 0 20px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.explorateur {
+    display: flex;
+    flex-direction: column;
+    background-color: #E9F0F6;
+    padding: 15px;
+    position: relative;
+
+}
+
+.fichiersimage {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contenuExplorateur {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    flex: 1;
+    min-height: 0;
+}
+
+.decoExplorateur {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icone_code {
+    position: static;
+    width: 100%;
+    height: auto;
+}
+
+
+
+.editeur {
+    background-color: white;
+}
+
+#logo{
+    width: auto;
+    height: 120px;
+    max-width: 200px;
+    display: block;
+    box-shadow: 100 4px 6px rgba(0, 0, 0, 0.1);
+    position: relative;
+    transition: transform 1s ease-in-out;
+
+}
+

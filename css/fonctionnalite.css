@@ -187,7 +187,15 @@ nav .active{
 }
 #dossier_logo:hover{
     cursor: pointer;
-    transform: scale(1.51);
+    transform: scale(1.31);
+}
+
+#icone_code{
+    transition: transform 0.3s ease-in-out;
+}
+#icone_code:hover{
+    cursor: pointer;
+    transform: scale(1.31);
 }
 
 .code {
@@ -281,3 +289,4 @@ nav .active{
     position: relative;
     z-index: 1;
 }
+

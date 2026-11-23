@@ -526,11 +526,9 @@ Identifiants
 }
 
 #rejoindre:hover{
-
     background-color: rgb(167, 187, 204);
     color: aliceblue;
     cursor: pointer;
-
 }
 
 #rejoindre,
@@ -545,26 +543,26 @@ Identifiants
     background: rgba(255, 255, 255, 0.6);  
 }
 
-.question input.erreur {
+.champ_connexion input.erreur {
     border-color: #c52222;
-    outline: 2px solid #c52222;
-    outline-offset: -2px;
 }
 
-#mail-check,
-#mdp-check {
+#erreur_mail,
+#erreur_mdp {
     color: #9e1717;
     font-family: Arial, sans-serif;
-    font-size: 15px;
+    font-size: 13px;
     text-align: left;
+    margin-top: 4px;
 }
 
-#mail-check:empty,
-#mdp-check:empty {
+#erreur_mail:empty,
+#erreur_mdp:empty {
     display: none;
 }
 
-.page_login {
+/* Connexion modal */
+.fenetre_connexion {
     display: none;
     opacity: 0;
     position: fixed;
@@ -572,180 +570,184 @@ Identifiants
     left: 50%;
     transform: translate(-50%, -50%);
     z-index: 101;
-    filter: none;
-    backdrop-filter: none;
-    -webkit-backdrop-filter: none;
     width: 70%;
     max-width: 500px;
-    padding: 28px 32px;
+    padding: 25px;
     background-color: aliceblue;
-    color: #111827;
-    border-radius: 16px;
-    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18);
+    color: rgb(8, 35, 58);
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
     box-sizing: border-box;
     transition: all 0.3s ease-in-out;
 }
 
-.page_login .questionnaire {
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-    opacity: 1;
-    position: static;
-    transform: none;
-    width: 100%;
-    max-width: none;
-    padding: 0;
-    margin: 14px 0;
+.fenetre_connexion #bouton_fermer_login {
+    position: absolute;
+    top: 10px;
+    right: 10px;
     background: transparent;
-    box-shadow: none;
-    text-align: left;
+    border: none;
+    color: rgb(8, 35, 58);
+    font-size: 22px;
+    cursor: pointer;
+    padding: 5px 10px;
+    transition: all 0.3s ease-in-out;
 }
 
-.page_login h2 {
-    color: #111827;
+.fenetre_connexion #bouton_fermer_login:hover {
+    color: #39658a;
+    transform: scale(1.2);
+}
+
+.fenetre_connexion h2 {
+    color: rgb(8, 35, 58);
     font-size: 24px;
-    font-weight: 800;
-    margin: 0 0 6px 0;
+    margin: 0 0 8px 0;
     text-align: center;
 }
 
-.page_login > p {
-    color: #6b7280;
-    font-size: 13px;
-    margin: 0 0 20px 0;
+.fenetre_connexion .sous_titre_connexion {
+    color: #39658a;
+    font-size: 14px;
+    margin: 0 0 15px 0;
     text-align: center;
 }
 
-.page_login a,
-.page_login a:visited,
-.page_login .link {
+.fenetre_connexion .lien_connexion {
     color: #2563eb;
     text-decoration: underline;
-    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
 }
 
-.page_login a:hover,
-.page_login .link:hover {
+.fenetre_connexion .lien_connexion:hover {
     color: #54c6e0;
 }
 
-.page_login #fermer {
-    color: #6b7280;
-    background: transparent;
-}
-
-.page_login #fermer:hover {
-    color: #111827;
-    background-color: #f3f4f6;
-}
-
-.page_login .question label {
-    color: #374151;
-    font-size: 13px;
-    font-weight: 600;
-}
-
-.page_login .question input {
-    background-color: #ffffff;
-    color: #111827;
-    border: 1px solid #d1d5db;
-    border-radius: 8px;
-    padding: 10px 12px;
-    font-size: 14px;
+.fenetre_connexion .formulaire_connexion {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
     width: 100%;
+    margin: 15px 0;
+    text-align: left;
+}
+
+.fenetre_connexion .champ_connexion {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.fenetre_connexion .champ_connexion label {
+    color: rgb(8, 35, 58);
+    font-size: 14px;
+}
+
+.fenetre_connexion .champ_connexion input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #8cb9d6;
+    outline: none;
+    font-size: 14px;
+    background-color: white;
+    color: rgb(8, 35, 58);
     box-sizing: border-box;
-    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    transition: all 0.3s ease-in-out;
 }
 
-.page_login .question input::placeholder {
-    color: #9ca3af;
-}
-
-.page_login .question input:focus {
+.fenetre_connexion .champ_connexion input:focus {
     border-color: #54c6e0;
-    box-shadow: 0 0 0 3px rgba(84, 198, 224, 0.2);
 }
 
-.page_login .checkbox-container {
+.fenetre_connexion .options_connexion {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 10px;
-    color: #374151;
+    flex-wrap: nowrap;
     font-size: 13px;
+    color: rgb(8, 35, 58);
 }
 
-.page_login .checkbox-container label {
-    color: #374151;
+.fenetre_connexion .options_connexion .label_souvenir {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
     margin-right: auto;
-}
-
-.page_login .questionnaire button[type="submit"],
-.page_login .btn-submit {
-    width: 100%;
-    margin-left: 0;
-    padding: 11px 16px;
-    border: none;
-    border-radius: 8px;
-    background-color: #54c6e0;
-    color: #ffffff;
-    font-family: inherit;
-    font-size: 14px;
-    font-weight: 600;
     cursor: pointer;
-    transition: background-color 0.2s ease;
 }
 
-.page_login .questionnaire button[type="submit"]:hover,
-.page_login .btn-submit:hover {
-    background-color: #54c6e076;
+.fenetre_connexion .options_connexion input {
+    width: auto;
+    cursor: pointer;
 }
 
-.page_login .social_login {
-    margin-top: 18px;
-    padding-top: 14px;
-    border-top: 1px solid #e5e7eb;
+.fenetre_connexion .options_connexion .lien_connexion {
+    white-space: nowrap;
+    margin-left: auto;
 }
 
-.page_login .social-title {
-    color: #6b7280;
-    font-size: 12px;
+.fenetre_connexion .bouton_connexion {
+    width: 100%;
+    padding: 12px 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: #54c6e0;
+    color: white;
+    font-family: "Archivo Black", sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.fenetre_connexion .bouton_connexion:hover {
+    background-color: #39658a;
+}
+
+.fenetre_connexion .connexion_rapide {
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #8cb9d6;
+}
+
+.fenetre_connexion .titre_rapide {
+    color: #39658a;
+    font-size: 13px;
     text-align: center;
     margin: 0 0 12px 0;
 }
 
-.page_login .social_button {
+.fenetre_connexion .boutons_rapide {
     display: flex;
+    justify-content: center;
     gap: 12px;
 }
 
-.page_login .social_button button {
+.fenetre_connexion .boutons_rapide button {
     flex: 1;
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 8px;
-    padding: 9px 12px;
-    border: 1px solid #d1d5db;
-    border-radius: 8px;
-    background-color: #ffffff;
-    color: #111827;
-    font-family: inherit;
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: 1px solid #8cb9d6;
+    background-color: white;
+    color: rgb(8, 35, 58);
+    font-family: "Archivo Black", sans-serif;
     font-size: 13px;
-    font-weight: 600;
     cursor: pointer;
-    transition: background-color 0.2s ease, border-color 0.2s ease;
+    transition: all 0.3s ease-in-out;
 }
 
-.page_login .social_button button:hover {
-    background-color: #f9fafb;
-    border-color: #9ca3af;
+.fenetre_connexion .boutons_rapide button:hover {
+    background-color: rgb(222, 231, 248);
 }
 
-.page_login .social_button button img {
+.fenetre_connexion .boutons_rapide button img {
     width: 18px;
     height: 18px;
-    object-fit: contain;
-    flex-shrink: 0;
 }

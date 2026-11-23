@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> Vcloud </title>
-    <link rel="stylesheet" href="accueil.css">
+    <link rel="stylesheet" href="css/accueil.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
@@ -16,7 +16,7 @@
     <nav class="table">
     <a class="active">Accueil</a>
     <a href="fonctionnalite.html" >Fonctionnalités</a>
-    <a href="https://support.microsoft.com/fr-fr/onedrive/how-onedrive-safeguards-your-data-in-the-cloud"id="securite">Sécurité</a>
+    <a href="security.html"id="securite">Sécurité</a>
     <a href="aide.html" id="aide">Aide</a>
     <!--LIEN HREF TEMPORAIRE-->
     </nav>
@@ -94,18 +94,18 @@
 </div>
 
 
-<div class="page_login" id="loginModal">
-    <button type="button" id="fermer" aria-label="Fermer la fenêtre de connexion">✕</button>
+<div class="fenetre_connexion" id="modal_connexion">
+    <button type="button" id="bouton_fermer_login" aria-label="Fermer la fenêtre de connexion">✕</button>
 
-    <div class="login-header">
+    <div class="entete_connexion">
         <h2>Connexion à votre compte</h2>
-        <p class="login-subtitle">
-            Ou <a href="#" class="link" id="createAccountLink">créez un nouveau compte gratuitement</a>
+        <p class="sous_titre_connexion">
+            Ou <a href="#" class="lien_connexion" id="lien_creer_compte">créez un nouveau compte gratuitement</a>
         </p>
     </div>
 
-    <form class="questionnaire" id="loginForm" novalidate>
-        <div class="question">
+    <form class="formulaire_connexion" id="formulaire_connexion" novalidate>
+        <div class="champ_connexion">
             <label for="email">Adresse mail :</label>
             <input
                 type="email"
@@ -115,10 +115,10 @@
                 placeholder="nom.prenom@exemple.com"
                 required
             >
-            <span id="mail-check" role="alert" aria-live="polite"></span>
+            <span id="erreur_mail" role="alert" aria-live="polite"></span>
         </div>
 
-        <div class="question">
+        <div class="champ_connexion">
             <label for="password">Mot de passe :</label>
             <input
                 type="password"
@@ -128,11 +128,11 @@
                 placeholder="Mot de passe"
                 required
             >
-            <span id="mdp-check" role="alert" aria-live="polite"></span>
+            <span id="erreur_mdp" role="alert" aria-live="polite"></span>
         </div>
 
-        <div class="checkbox-container">
-            <label for="souvenir" class="checkbox-label">
+        <div class="options_connexion">
+            <label for="souvenir" class="label_souvenir">
                 <input
                     type="checkbox"
                     id="souvenir"
@@ -140,22 +140,22 @@
                 >
                 <span>Se souvenir de moi</span>
             </label>
-            <a href="#" class="link" id="forgotPasswordLink">Mot de passe oublié ?</a>
+            <a href="#" class="lien_connexion" id="lien_mdp_oublie">Mot de passe oublié ?</a>
         </div>
 
-        <div class="submit-container">
-            <button type="submit" class="btn-submit">Se connecter</button>
+        <div class="zone_validation">
+            <button type="submit" class="bouton_connexion">Se connecter</button>
         </div>
     </form>
 
-    <div class="social_login">
-    <p class="social-title">Ou continuer avec</p>
-        <div class="social_button">
-            <button type="button" id="googleLogin">
+    <div class="connexion_rapide">
+        <p class="titre_rapide">Ou continuer avec</p>
+        <div class="boutons_rapide">
+            <button type="button" id="connexion_google">
                 <img src="assets/google.png" alt="Google">
                 <span>Google</span>
             </button>
-            <button type="button" id="appleLogin">
+            <button type="button" id="connexion_apple">
                 <img src="assets/apple.png" alt="Apple">
                 <span>Apple</span>
             </button>
@@ -163,16 +163,12 @@
     </div>
 </div>
 
-<div class="overlay" id="loginOverlay"></div>
-<script src="easter_egg.js"></script>
+<div class="overlay"></div>
+<script src="js/easter_egg.js"></script>
 <script>
-
-
-    
-
 $(document).ready(function() {
 
-    $("#premium").click(()=>{
+    $("#premium").click(function() {
         $(".click").css("opacity", "0");
         setTimeout(function() {
             $(".click").css("display", "none");
@@ -181,41 +177,33 @@ $(document).ready(function() {
         $(".overlay").css("display", "block");
         $(".offre").css("display", "block");
 
-        setTimeout(()=>{
+        setTimeout(function() {
             $(".overlay").css("opacity", "1");
             $(".offre").css("opacity", "1");
-        })
-        
-
+        }, 50);
     });
 
-    $("#boutonfermer").click(()=>{
-
+    $("#boutonfermer").click(function() {
         $(".offre").css("opacity", "0");
         $(".overlay").css("opacity", "0");
 
         setTimeout(function() {
-
             $(".offre").css("display", "none");
             $(".overlay").css("display", "none");
-
             $(".click").css("display", "");
 
             setTimeout(function() {
                 $(".click").css("opacity", "1");
             }, 10);
-
         }, 100);
-
     });
-        
-    $("#logo").click(()=>{
+
+    $("#logo").click(function() {
         window.open("assets/logocloud.png", "_blank");
     });
 
-
-    //Bouton formulaire "Rejoigner nous"
-    $("#rejoindre").click(function() {
+    $("#rejoindre").click(function(event) {
+        event.preventDefault();
         $(".click").css("opacity", "0");
 
         setTimeout(function() {
@@ -223,76 +211,65 @@ $(document).ready(function() {
         }, 400);
 
         $(".overlay").css("display", "block");
-        $(".page_login").css("display", "block");
+        $(".fenetre_connexion").css("display", "block");
 
         setTimeout(function() {
-            $(".page_login").css("opacity", "1");
+            $(".fenetre_connexion").css("opacity", "1");
             $(".overlay").css("opacity", "1");
         }, 50);
     });
 
-$("#fermer").click(function() {
-
-    $(".page_login").css("opacity", "0");
-    $(".overlay").css("opacity", "0");
-
-    setTimeout(function() {
-
-        $(".page_login").css("display", "none");
-        $(".overlay").css("display", "none");
-
-        $(".click").css("display", "");
+    $("#bouton_fermer_login").click(function() {
+        $(".fenetre_connexion").css("opacity", "0");
+        $(".overlay").css("opacity", "0");
 
         setTimeout(function() {
-            $(".click").css("opacity", "1");
-        }, 50);
+            $(".fenetre_connexion").css("display", "none");
+            $(".overlay").css("display", "none");
+            $(".click").css("display", "");
 
-    }, 400);
+            setTimeout(function() {
+                $(".click").css("opacity", "1");
+            }, 50);
+        }, 400);
+    });
 
-});
-});
+    function verifierMail() {
+        let mail = $("#email").val();
+        let formatMail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-function verifierMail() {
-    let mail = $("#email").val();
-    let formatMail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-    if (formatMail.test(mail) && $("#email")[0].validity.valid) {
-        $("#email").removeClass("erreur");
-        $("#mail-check").text("");
-    } else {
-        $("#email").addClass("erreur");
-        $("#mail-check").text("Adresse e-mail invalide");
+        if (formatMail.test(mail) && $("#email")[0].validity.valid) {
+            $("#email").removeClass("erreur");
+            $("#erreur_mail").text("");
+        } else {
+            $("#email").addClass("erreur");
+            $("#erreur_mail").text("Adresse e-mail invalide");
+        }
     }
-}
 
-function verifierMdp() {
-    let mdp = $("#password").val();
+    function verifierMdp() {
+        let mdp = $("#password").val();
 
-    if (mdp.length >= 8 && mdp.length <= 200) {
-        $("#password").removeClass("erreur");
-        $("#mdp-check").text("");
-    } else {
-        $("#password").addClass("erreur");
-        $("#mdp-check").text("Les mots de passe doivent contenir entre 8 et 200 caractères.");
+        if (mdp.length >= 8 && mdp.length <= 200) {
+            $("#password").removeClass("erreur");
+            $("#erreur_mdp").text("");
+        } else {
+            $("#password").addClass("erreur");
+            $("#erreur_mdp").text("Les mots de passe doivent contenir entre 8 et 200 caractères.");
+        }
     }
-}
 
+    $("#email").on("input", verifierMail);
+    $("#password").on("input", verifierMdp);
 
-$("#email").on("input", verifierMail);
-$("#password").on("input", verifierMdp);
+    $("#formulaire_connexion").prop("noValidate", true);
 
-$(".page_login .questionnaire").prop("noValidate", true);
+    $("#formulaire_connexion").on("submit", function(event) {
+        event.preventDefault();
+        verifierMail();
+        verifierMdp();
+    });
 
-$(".page_login .questionnaire").on("submit", function (event) {
-    event.preventDefault();
-    verifierMail();
-    verifierMdp();
 });
-
-
 </script>
-
 </body>
-
-
-

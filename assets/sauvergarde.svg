@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Rack 1 -->
+  <rect x="60" y="60" width="282" height="106" rx="22"/>
+  <circle cx="118" cy="113" r="13" fill="currentColor" stroke="none"/>
+  <line x1="182" y1="113" x2="286" y2="113"/>
+  <!-- Rack 2 -->
+  <rect x="60" y="212" width="282" height="106" rx="22"/>
+  <circle cx="118" cy="265" r="13" fill="currentColor" stroke="none"/>
+  <line x1="182" y1="265" x2="286" y2="265"/>
+  <!-- Sync en bas à droite : arc + pointe, dupliqué par rotation 180° -->
+  <g>
+    <path d="M369.6 320.9 A60 60 0 0 1 436.4 400.5"/>
+    <polygon points="462,388 413,406 418,451" fill="currentColor" stroke="none"/>
+    <g transform="rotate(180 380 380)">
+      <path d="M369.6 320.9 A60 60 0 0 1 436.4 400.5"/>
+      <polygon points="462,388 413,406 418,451" fill="currentColor" stroke="none"/>
+    </g>
+  </g>
+</svg>

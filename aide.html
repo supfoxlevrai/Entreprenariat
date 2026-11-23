@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> Aide </title>
-    <link rel="stylesheet" href="aide.css">
+    <link rel="stylesheet" href="css/aide.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
@@ -16,11 +16,11 @@
     <nav class="table">
     <a href="accueil.html">Accueil</a>
     <a href="fonctionnalite.html" >Fonctionnalités</a>
-    <a href="https://support.microsoft.com/fr-fr/onedrive/how-onedrive-safeguards-your-data-in-the-cloud"id="securite">Sécurité</a>
+    <a href="security.html"id="securite">Sécurité</a>
     <a class="active" id="aide">Aide</a>
     <!--LIEN HREF TEMPORAIRE-->
     </nav>
-    <button id="premium">PREMIUM</button>
+    <button id="premium" onclick="window.location.href='accueil.html#premium_offre'">PREMIUM</button>
 </div>
 <div class="enveloppe">
     <main class="contenu">
@@ -46,40 +46,43 @@
     </div>
 <div class="trois_cadre click">
     <div class="encadre">
-        <img src="assets/classeur.svg" alt="classeur" width="40" height="40"/>
+        <img src="assets/compte.svg" alt="compte" width="40" height="40"/>
         <div class="texte">
-            <p class="encadre_gras">Votre compte</p>
+            <p class="encadre_gras">Compte</p>
         </div>
     </div>
     <div class="encadre">
-        <img src="assets/pc_mobile.svg" alt="pc_mobile" width="40" height="40"/>
+        <img src="assets/fonctionnalite.svg" alt="fonctionnalite" width="40" height="40"/>
         <div class="texte">
-            <p class="encadre_gras">Les fonctionnalités</p>
+            <p class="encadre_gras">Fonctionnalités</p>
         </div>
     </div>
     <div class="encadre">
-        <img src="assets/actualisation.svg" alt="actualisation" width="40" height="40" id="icon_actualisation"/>
+        <img src="assets/securite.svg" alt="securite" width="40" height="40" id="icon_actualisation"/>
         <div class="texte">
             <p class="encadre_gras">Sécurité</p>
         </div>
     </div>
     <div class="encadre">
-        <img src="assets/actualisation.svg" alt="actualisation" width="40" height="40" id="icon_actualisation"/>
+        <img src="assets/premium.svg" alt="premium" width="40" height="40" id="icon_actualisation"/>
         <div class="texte">
             <p class="encadre_gras">Premium</p>
         </div>
     </div>
     <div class="encadre">
-        <img src="assets/pc_mobile.svg" alt="pc_mobile" width="40" height="40"/>
+        <img src="assets/synchro.svg" alt="synchro" width="40" height="40"/>
         <div class="texte">
-            <p class="encadre_gras"><br></p>
+            <p class="encadre_gras">Synchronisation / sauvegarde</p>
         </div>
     </div>
     <div class="encadre">
-        <img src="assets/pc_mobile.svg" alt="pc_mobile" width="40" height="40"/>
+        <img src="assets/assistance.svg" alt="assistance" width="40" height="40"/>
         <div class="texte">
-            <p class="encadre_gras">Accessible partout <br></p>
+            <p class="encadre_gras">Assistance technique</p>
         </div>
     </div>
+</div>
+<div class="fixed-box">
+    <img id="message" src="assets/message.svg" alt="message" width="40" height="40"/>
 </div>
 </body>

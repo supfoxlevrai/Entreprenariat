@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> Fonctionnalités </title>
-    <link rel="stylesheet" href="fonctionnalite.css">
+    <link rel="stylesheet" href="css/fonctionnalite.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
@@ -16,14 +16,14 @@
     <nav class="table">
     <a href="accueil.html">Accueil</a>
     <a  class="active" >Fonctionnalités</a>
-    <a href="https://support.microsoft.com/fr-fr/onedrive/how-onedrive-safeguards-your-data-in-the-cloud"  id="securite">Sécurité</a>
+    <a href="security.html"  id="securite">Sécurité</a>
     <a href="aide.html" id="aide">Aide</a>
     <!--LIEN HREF TEMPORAIRE TGTGTGTGT-->
     </nav>
-    <button id="premium">PREMIUM</button>
+    <button id="premium" onclick="window.location.href='accueil.html#premium_offre'">PREMIUM</button>
 </div>
 
-<div class="enveloppe">
+<div class="enveloppe click">
 <div class="bloc-profil un">
     <div class="profil">
         <div class="conteneur">
@@ -70,9 +70,17 @@
     </div>
     </div>
 
+
+
+
+
     <script>
         $("#dossier_logo").on('click', function(){
             window.location.href = "drive.html";
+        })
+
+        $("#icone_code").on('click', function(){
+            window.location.href = "editeur.html";
         })
 
         

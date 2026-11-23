@@ -1,7 +1,7 @@
 
 html {
     background: linear-gradient(
-        to bottom, rgba(49, 98, 141, 0.79), white
+        to bottom, rgba(49, 98, 141, 0.79), white 
     );
     color: rgb(8, 35, 58);
     user-select: none;
@@ -160,7 +160,7 @@ nav .active {
     margin: 0;
     padding: 25px;
     border-radius: 90px;
-    width: 300px;
+    width: 265px;
     min-height: 50px;
     box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
     border: 2px solid transparent;
@@ -190,4 +190,20 @@ nav .active {
     border-radius: 15px;
     background-color: rgba(255, 255, 255, 0.2);
     border: 2px solid rgba(255, 255, 255, 0.4);
+}
+ /*contacter nous*/
+ .fixed-box {
+    position: fixed;
+    bottom: 25px;
+    right: 40px;
+    width: 40px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    z-index: 9999;
+background: aliceblue;}
+
+.message{
+    background-color: black;
 }

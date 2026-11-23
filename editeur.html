@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Véditeur </title>
+    <link rel="stylesheet" href="css/editeur.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/quill/2.0.2/quill.snow.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+</head>
+<body>
+<div class="blocPrincipal">
+
+<div class="blocTitre">
+    <a href="javascript:decalage('fonctionnalite.html')"><img id="logo" class="logo" src="assets/Logo_site.png" alt="logo"></a>
+    <div class="Titredes">
+    <h1> Vcoding</h1>
+    <p>Codez, exécutez et sauvegardez vos projets dans le cloud.</p></div>
+    <button type="button" id="dossier"><img src="assets/fichier.svg" alt="dossier" width="25"> Mes dossiers <i class="fa-solid fa-chevron-down"></i></button>
+    <p> |</p>
+    <p> Nom_fichier</p>
+    
+    <div class="boutons">
+        <button id="executer">Exécuter </button>
+        <button class="options">⋯</button>
+    </div>
+</div>
+
+<div class="blocEdition">
+
+
+    <div class="explorateur">
+
+        <div class="fichiersimage">
+            <img src="assets/fichier.svg" alt="dossier" width="35">
+            <h3>Explorateur de fichiers</h3>
+        </div>
+
+        <div class="contenuExplorateur">
+
+            <div class="decoExplorateur">
+                <img src="assets/icone_code_relief.svg" class="icone_code" alt="icone_code">
+            </div>
+            <div class="listeFichiers">
+                <!-- Tes futurs fichiers -->
+                <ul>
+                    <li>Pommz</li>
+                    <li>pomme</li>
+                    <li>Pommz</li>
+                    <li>pomme</li>
+                    <li>Pommz</li>
+                    <li>pomme</li>
+                    <li>Pommz</li>
+                    <li>pomme</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+    <div id="editor" class="editeur">
+        <!-- Monaco Editor -->
+        
+    </div>
+</div>
+
+</div>
+</body>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/quill/2.0.2/quill.min.js"></script>
+<script>
+
+    let logo = document.querySelector("#logo");
+    function decalage(URL) {
+        logo.style.transform = "translateX(-250px)";
+
+        setTimeout(function() {
+            window.location = URL;
+        }, 1000);
+    }
+
+    const quill = new Quill('#editor', {
+      theme: 'snow'
+    });
+
+</script>
+</html>
+    
