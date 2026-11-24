@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> Vcloud </title>
-    <link rel="stylesheet" href="css/accueil.css">
+    <link rel="stylesheet" href="../css/accueil.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
@@ -12,7 +12,7 @@
 </head>
 <body>
 <div class="options click">
-    <img src="assets/Logo_site.png" alt="Logo_site" class="logo" />
+    <img src="../assets/Logo_site.png" alt="Logo_site" class="logo" />
     <nav class="table">
     <a class="active">Accueil</a>
     <a href="fonctionnalite.html" >Fonctionnalités</a>
@@ -27,28 +27,28 @@
     
     <br>
     <a href="#" class="bouton" id="rejoindre">
-        <img src="assets/nuage_noir.svg" alt="nuage_noir" width="30" height="30" />
+        <img src="../assets/nuage_noir.svg" alt="nuage_noir" width="30" height="30" />
         <span id="separator"></span> Rejoignez-nous / Connectez-vous
-        <img src="assets/fleche-vers-la-droite.svg" alt="fleche" width="30" height="30" />
+        <img src="../assets/fleche-vers-la-droite.svg" alt="fleche" width="30" height="30" />
     </a>
 </div>
 <div class="trois_cadre click">
     <div class="encadre">
-        <img src="assets/classeur.svg" alt="classeur" width="40" height="40"/>
+        <img src="../assets/classeur.svg" alt="classeur" width="40" height="40"/>
         <div class="texte">
             <p class="encadre_gras">vos fichiers et projets <br> même endroit</p>
             <p class="encadre_normal">Centralisez vos documents, <br>projets et outils de développement.</p>
         </div>
     </div>
     <div class="encadre">
-        <img src="assets/pc_mobile.svg" alt="pc_mobile" width="40" height="40"/>
+        <img src="../assets/pc_mobile.svg" alt="pc_mobile" width="40" height="40"/>
         <div class="texte">
             <p class="encadre_gras">Accessible partout <br></p>
             <p class="encadre_normal">Travaillez sur vos projets ou que vous<br>soyez, depuis n'importe quel appareil.</p>
         </div>
     </div>
     <div class="encadre">
-        <img src="assets/actualisation.svg" alt="actualisation" width="40" height="40" id="icon_actualisation"/>
+        <img src="../assets/actualisation.svg" alt="actualisation" width="40" height="40" id="icon_actualisation"/>
         <div class="texte">
             <p class="encadre_gras">Une progression continue <br></p>
             <p class="encadre_normal">Retrouvez vos travaux et continuez <br>sans rien perdre, sur tous vos appareils.</p>
@@ -152,11 +152,11 @@
         <p class="titre_rapide">Ou continuer avec</p>
         <div class="boutons_rapide">
             <button type="button" id="connexion_google">
-                <img src="assets/google.png" alt="Google">
+                <img src="../assets/google.png" alt="Google">
                 <span>Google</span>
             </button>
             <button type="button" id="connexion_apple">
-                <img src="assets/apple.png" alt="Apple">
+                <img src="../assets/apple.png" alt="Apple">
                 <span>Apple</span>
             </button>
         </div>
@@ -164,7 +164,7 @@
 </div>
 
 <div class="overlay"></div>
-<script src="js/easter_egg.js"></script>
+<script src="../js/easter_egg.js"></script>
 <script>
 $(document).ready(function() {
 
@@ -199,7 +199,7 @@ $(document).ready(function() {
     });
 
     $("#logo").click(function() {
-        window.open("assets/logocloud.png", "_blank");
+        window.open("../assets/logocloud.png", "_blank");
     });
 
     $("#rejoindre").click(function(event) {
