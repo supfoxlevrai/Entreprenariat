@@ -20,12 +20,12 @@ CREATE TABLE IF NOT EXISTS dossiers (
     CONSTRAINT fk_dossier_utilisateur
         FOREIGN KEY (user_id)
         REFERENCES utilisateurs(id)
-        ON DELETE CASCADE,
+        ON DELETE CASCADE, -- A quel utilisateur appartient le dossier 
 
     CONSTRAINT fk_dossier_parent
         FOREIGN KEY (id_parent, user_id)
         REFERENCES dossiers(id_dossier, user_id)
-        ON DELETE CASCADE,
+        ON DELETE CASCADE, -- A quel dossier appartient le dossier, garantissant que le parent appartient au même utilisateur
 );
 
 CREATE TABLE IF NOT EXISTS fichiers (
@@ -41,7 +41,12 @@ CREATE TABLE IF NOT EXISTS fichiers (
     CONSTRAINT fk_fichier_utilisateur
         FOREIGN KEY (user_id)
         REFERENCES utilisateurs(id)
-        ON DELETE CASCADE
+        ON DELETE CASCADE -- A quel utilisateur appartient le fichier
+
+    CONSTRAINT fk_fichier_dossier
+        FOREIGN KEY (id_dossier, user_id)
+        REFERENCES dossiers(id_dossier, user_id)
+        ON DELETE SET NULL 
 );
 
 
