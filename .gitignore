@@ -25,6 +25,6 @@ replay_pid*
 
 *.db
 *.env
-*.venv/
-
+.venv/
+uploads/*
 __pycache__/

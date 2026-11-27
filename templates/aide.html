@@ -18,7 +18,6 @@
     <a href="fonctionnalite.html" >Fonctionnalités</a>
     <a href="security.html"id="securite">Sécurité</a>
     <a class="active" id="aide">Aide</a>
-    <!--LIEN HREF TEMPORAIRE-->
     </nav>
     <button id="premium" onclick="window.location.href='accueil.html#premium_offre'">PREMIUM</button>
 </div>
@@ -45,44 +44,64 @@
         <h2>Quel est l'objet de votre demande ?</h2>
     </div>
 <div class="trois_cadre click">
-    <div class="encadre">
+    <button id="compte_info" class="encadre">
         <img src="../assets/compte.svg" alt="compte" width="40" height="40"/>
-        <div class="texte">
-            <p class="encadre_gras">Compte</p>
-        </div>
-    </div>
-    <div class="encadre">
+        <p class="encadre_gras">Compte</p>
+    </button>
+    <button id="fonctionnalite_info" class="encadre">
         <img src="../assets/fonctionnalite.svg" alt="fonctionnalite" width="40" height="40"/>
-        <div class="texte">
-            <p class="encadre_gras">Fonctionnalités</p>
-        </div>
-    </div>
-    <div class="encadre">
+        <p class="encadre_gras">Fonctionnalités</p>
+    </button>
+    <button id="securite_info" class="encadre">
         <img src="../assets/securite.svg" alt="securite" width="40" height="40" id="icon_actualisation"/>
-        <div class="texte">
-            <p class="encadre_gras">Sécurité</p>
-        </div>
-    </div>
-    <div class="encadre">
-        <img src="../assets/premium.svg" alt="premium" width="40" height="40" id="icon_actualisation"/>
-        <div class="texte">
-            <p class="encadre_gras">Premium</p>
-        </div>
-    </div>
-    <div class="encadre">
+        <p class="encadre_gras">Sécurité</p>
+    </button>
+    <button id="premium_info" class="encadre">
+        <img src="../assets/premium.svg" alt="premium_info" width="40" height="40" id="icon_actualisation"/>
+        <p class="encadre_gras">Premium</p>
+    </button>
+    <button id="synchro_info" class="encadre">
         <img src="../assets/synchro.svg" alt="synchro" width="40" height="40"/>
-        <div class="texte">
-            <p class="encadre_gras">Synchronisation / sauvegarde</p>
-        </div>
-    </div>
-    <div class="encadre">
+        <p class="encadre_gras">Synchronisation / sauvegarde</p>
+    </button>
+    <button id="assistance_info" class="encadre">
         <img src="../assets/assistance.svg" alt="assistance" width="40" height="40"/>
-        <div class="texte">
-            <p class="encadre_gras">Assistance technique</p>
-        </div>
-    </div>
+        <p class="encadre_gras">Assistance technique</p>
+    </button>
 </div>
-<div class="fixed-box">
+
+<div class="boite_contact">
     <img id="message" src="../assets/message.svg" alt="message" width="40" height="40"/>
 </div>
+
+<div class="overlay"></div>
+
+<div class="details" id="details-compte">
+    <button type="button" class="boutonfermer">✕</button>
+    <h1>Compte</h1>
+</div>
+<div class="details" id="details-fonctionnalite">
+    <button type="button" class="boutonfermer">✕</button>
+    <h1>Fonctionnalités</h1>
+</div>
+<div class="details" id="details-securite">
+    <button type="button" class="boutonfermer">✕</button>
+    <h1>Sécurité</h1>
+</div>
+<div class="details" id="details-premium">
+    <button type="button" class="boutonfermer">✕</button>
+    <h1>Premium</h1>
+</div>
+<div class="details" id="details-synchro">
+    <button type="button" class="boutonfermer">✕</button>
+    <h1>Synchronisation / sauvegarde</h1>
+</div>
+<div class="details" id="details-assistance">
+    <button type="button" class="boutonfermer">✕</button>
+    <h1>Assistance technique</h1>
+</div>
+
+
+<script src="../js/aide.js"></script>
+
 </body>
