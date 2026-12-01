@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> Véditeur </title>
-    <link rel="stylesheet" href="../css/editeur.css">
+    <link rel="stylesheet" href="../css/editeur.css ">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet"> 
@@ -20,9 +20,9 @@
     <div class="Titredes">
     <h1> Vcoding</h1>
     <p>Codez, exécutez et sauvegardez vos projets dans le cloud.</p></div>
-    <button type="button" id="dossier"><img src="../assets/fichier.svg" alt="dossier" width="25"> Mes dossiers <i class="fa-solid fa-chevron-down"></i></button>
+    <button type="button" id="Boutondossier"><img src="../assets/fichier.svg" alt="dossier" width="25"> Nouveau </button>
     <p> |</p>
-    <p> Nom_fichier</p>
+    <p id="Nom_fichier"> Nom_fichier</p>
     
     <div class="boutons">
         <button id="executer">Exécuter </button>
@@ -36,8 +36,17 @@
     <div class="explorateur">
 
         <div class="fichiersimage">
-            <img src="../assets/fichier.svg" alt="dossier" width="35">
+            <img src="../assets/dossierEditeur.svg" alt="dossier" width="35">
             <h3>Explorateur de fichiers</h3>
+                <label class="ajout">
+                    <img src="../assets/fichier.svg" alt="dossier"  height="30" width="35">
+                    <input type="file" multiple hidden>
+                </label>
+                <label class="ajoutDossier">
+                    <img src="../assets/dossierEditeur.svg" alt="Ajouter un dossier" width="35">
+                    <input type="file" webkitdirectory multiple hidden>
+                </label>
+
         </div>
 
         <div class="contenuExplorateur">
@@ -46,32 +55,28 @@
                 <img src="../assets/icone_code_relief.svg" class="icone_code" alt="icone_code">
             </div>
             <div class="listeFichiers">
-                <!-- Tes futurs fichiers -->
-                <ul>
-                    <li>Pommz</li>
-                    <li>pomme</li>
-                    <li>Pommz</li>
-                    <li>pomme</li>
-                    <li>Pommz</li>
-                    <li>pomme</li>
-                    <li>Pommz</li>
-                    <li>pomme</li>
-                </ul>
-            </div>
+            <ul class="liste"></ul>
+        </div>
         </div>
 
     </div>
-    <div id="editor" class="editeur">
-        <!-- Monaco Editor -->
-        
+    <div id="editor" class="editeur"> 
     </div>
 </div>
+<div class="overlay" ></div>
+<div class="Nouveau_fichier">
+    <label for="nom">Nom du fichier:</label>
+    <input type="text" id="nom" name="nom"  placeholder="WOWWWW.html"/>
+    <button id="creerFichier">Créer</button>
+<button id="annulerFichier">Annuler</button>
 
 </div>
-</body>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/quill/2.0.2/quill.min.js"></script>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/ace/1.44.0/ace.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/ace/1.44.0/ext-modelist.js"></script>
 <script src="../js/editeur.js"></script>
+
+</body>
 
 </html>
     

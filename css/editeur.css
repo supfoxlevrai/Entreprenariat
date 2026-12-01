@@ -6,6 +6,7 @@ html{
     font-family: "Archivo Black", sans-serif;
     min-height: 100%;
 }
+
 /*Bloc des titres */
 .blocPrincipal{
     background-color: #CDE3F3;
@@ -52,7 +53,7 @@ html{
     cursor: pointer;
     font-family: "Archivo Black", sans-serif;
     transition: all 0.3s ease-in-out;
-    
+
 }
 
 #executer:hover{
@@ -81,7 +82,7 @@ html{
     transform: scale(1.05);
 }
 
-#dossier{
+#Boutondossier{
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -95,10 +96,7 @@ html{
     font-family: "Archivo Black", sans-serif;
     transition: all 0.3s ease-in-out;
 }
-#dossier i {
-    padding-left: 5px;
 
-}
 /* Bloc d'édition */
 
 .blocEdition{
@@ -124,6 +122,11 @@ html{
     display: flex;
     align-items: center;
     gap: 10px;
+
+}
+
+.fichiersimage img:hover{
+    cursor: pointer;
 }
 
 .contenuExplorateur {
@@ -149,6 +152,9 @@ html{
 
 .editeur {
     background-color: white;
+    height: 650px;
+    min-width: 0;
+    position: relative;
 }
 
 #logo{
@@ -162,3 +168,105 @@ html{
 
 }
 
+
+
+.liste,
+.liste ul {
+    list-style: none;
+    padding-left: 20px;
+    margin: 0;
+}
+
+
+.titreDossier {
+    display: inline-block;
+    background-image: url("../assets/dossierEditeur.svg");
+    background-repeat: no-repeat;
+    background-size: 20px;
+    background-position: left center;
+    padding-left: 28px;
+    cursor: pointer;
+}
+
+
+.fichierExplorateur {
+    background-image: url("../assets/fichier.svg");
+    background-repeat: no-repeat;
+    background-size: 20px;
+    background-position: left center;
+    padding-left: 28px;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.fichierExplorateur:hover {
+    background-color: #D5E5F2;
+}
+
+.fichierExplorateur.selectionne {
+    background-color: #B8D5EA;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+    opacity: 0;
+    display: none;
+    transition: all ease-in-out 0.5s;
+
+}
+
+.Nouveau_fichier{
+    background-color: #ffffff;
+    padding: 20px 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    z-index: 103;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: none;
+    opacity: 0;
+    transition: all ease-in-out 0.5s;
+}
+
+.Nouveau_fichier label {
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+.Nouveau_fichier input {
+    padding: 5px 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.Nouveau_fichier button {
+    background-color: #6189ac;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-family: "Archivo Black", sans-serif;
+}
+
+.Nouveau_fichier button:hover {
+    background-color: #1f4d75;
+}
+
+#annulerFichier {
+    background-color: #E9F0F6;
+    color: rgb(8, 35, 58);
+}
