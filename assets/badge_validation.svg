@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
-  <!-- Rosette festonnée -->
-  <path d="M256 56 l34 40 50 -10 14 50 52 14 -10 50 44 30 -30 44 30 44 -44 30 10 50 -52 14 -14 50 -50 -10 -34 40 -34 -40 -50 10 -14 -50 -52 -14 10 -50 -44 -30 30 -44 -30 -44 44 -30 -10 -50 52 -14 14 -50 50 10 z" transform="translate(0,6) scale(0.96) translate(6,0)"/>
-  <path d="M180 262 l52 52 100 -112"/>
-</svg>

@@ -3,7 +3,8 @@ from dotenv import load_dotenv
 from auth import auth_bp
 import os
 
-## Tout mes commentaires ont été rédigés par copilot psq jai la flemme
+## Tout mes commentaires ont été rédigés par copilot psq jai la flemme 
+# bruh
 
 load_dotenv()
 
