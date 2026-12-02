@@ -285,7 +285,7 @@ Le **Cloud Étudiant / Université** a pour ambition de proposer une alternative
 
 ---
 
-***Votre nuage universitaire, pensé par des étudiants pour les étudiants.***
+***Votre nuage universitaire, pensé par des étudiants pour les étudiants .***
 
 
 
