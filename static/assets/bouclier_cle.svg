@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M256 44 l164 60 v148 c0 128 -108 186 -164 212 c-56 -26 -164 -84 -164 -212 V104 z"/>
+  <!-- Clé -->
+  <circle cx="230" cy="212" r="40"/>
+  <path d="M258 240 l88 88"/>
+  <path d="M304 286 l28 -28"/>
+  <path d="M330 312 l28 -28"/>
+</svg>

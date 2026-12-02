@@ -48,7 +48,7 @@ def register():
             """,
             (nom, prenom, email, mdp_hash),
         )
-        new_user_id = cur.fetchone()[0]
+        new_user_id = cur.fetchone()["id"]
         conn.commit()  # Validation définitive de la transaction en base
 
         # Ouverture de la session utilisateur dès l'inscription
@@ -86,14 +86,14 @@ def login():
         user = cur.fetchone()
 
         # Vérification de l'existence du compte et correspondance du mot de passe haché
-        if user is None or not check_password_hash(user[1], mdp):
+        if user is None or not check_password_hash(user["mdp"], mdp):
             if request.is_json:
                 return jsonify({"error": "Email ou mot de passe incorrect."}), 401
             flash("Email ou mot de passe incorrect.", "error")
             return redirect(url_for("accueil"))
 
         # Stockage de l'identifiant dans le cookie de session chiffré Flask
-        session["user_id"] = user[0]
+        session["user_id"] = user["id"]
 
         if request.is_json:
             return jsonify({"message": "Connexion réussie", "user_id": user[0]}), 200

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240">
+  <defs>
+    
+    <linearGradient id="padlock-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4877a1" />
+      <stop offset="100%" stop-color="#5d86ac" />
+    </linearGradient>
+
+    
+    <filter id="inset-depth" x="-20%" y="-20%" width="140%" height="140%">
+      
+      <feOffset dx="0" dy="9" in="SourceAlpha" result="offset-dark" />
+      <feGaussianBlur stdDeviation="6" in="offset-dark" result="blur-dark" />
+      <feComposite operator="out" in="SourceAlpha" in2="blur-dark" result="inverse-dark" />
+      <feFlood flood-color="#06192c" flood-opacity="0.88" result="color-dark" />
+      <feComposite operator="in" in="color-dark" in2="inverse-dark" result="inner-shadow" />
+
+      
+      <feOffset dx="0" dy="-2" in="SourceAlpha" result="offset-light" />
+      <feGaussianBlur stdDeviation="1.5" in="offset-light" result="blur-light" />
+      <feComposite operator="out" in="SourceAlpha" in2="blur-light" result="inverse-light" />
+      <feFlood flood-color="#d6e6f5" flood-opacity="0.35" result="color-light" />
+      <feComposite operator="in" in="color-light" in2="inverse-light" result="inner-highlight" />
+
+      
+      <feMerge>
+        <feMergeNode in="SourceGraphic" />
+        <feMergeNode in="inner-highlight" />
+        <feMergeNode in="inner-shadow" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  
+  <path fill="url(#padlock-grad)" fill-rule="evenodd" filter="url(#inset-depth)" d="
+      M 54 106
+      L 54 74
+      A 46 46 0 0 1 146 74
+      L 146 106
+      L 150 106
+      A 18 18 0 0 1 168 124
+      L 168 196
+      A 18 18 0 0 1 150 214
+      L 50 214
+      A 18 18 0 0 1 32 196
+      L 32 124
+      A 18 18 0 0 1 50 106
+      Z
+
+      M 72 106
+      L 72 74
+      A 28 28 0 0 1 128 74
+      L 128 106
+      Z
+
+      M 94 160.65
+      A 14 14 0 1 1 106 160.65
+      L 110 184
+      Q 110 189 105 189
+      L 95 189
+      Q 90 189 90 184
+      Z
+    " />
+</svg>

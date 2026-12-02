@@ -1,0 +1,295 @@
+html {
+    background: linear-gradient(
+        to bottom, rgba(49, 98, 141, 0.79), white 
+    );
+    color: rgb(8, 35, 58);
+    user-select: none;
+    font-family: "Archivo Black", sans-serif;
+    min-height: 100%;
+
+}
+
+/*Logo*/
+
+.logo {
+    width: auto;
+    height: 120px;
+    max-width: 200px;
+    object-fit: contain;
+    display: block;
+    position: relative;
+    top: 15px;
+}
+
+
+body {
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* barre de naviguation */
+
+nav {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    padding: 10px 20px;
+    color: aliceblue;
+    border-radius: 25px;
+    transition: all 0.3s ease-in-out;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    cursor: pointer;
+}
+
+nav .active {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Elements de la page principale */
+
+.options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+    padding: 0 12px;
+    margin: 0;
+    box-sizing: border-box;
+    font-size: 15px;
+    position: relative;
+    z-index: 10;
+}
+
+.options button {
+    background-color: rgb(255, 255, 255);
+    color: rgb(8, 35, 58);
+    padding: 15px 20px;
+    border-radius: 25px;
+    margin: 0;
+    cursor: pointer;
+    transition: all ease-in-out 0.3s;
+    border: none;
+    font-family: "Archivo Black", sans-serif;
+}
+
+.options button:hover {
+    background-color: rgba(231, 224, 224, 0.5);
+    color: aliceblue;
+}
+
+.enveloppe {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+
+    box-sizing: border-box;
+    width: auto;
+    flex: 1;
+    padding: 20px;
+
+}
+
+.contenu {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 0 25px;
+}
+
+.introduction {
+    text-align: center;
+    margin-bottom: 2px;
+}
+
+.introduction h1 {
+    font-family: 'Archivo Black', sans-serif;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.introduction h1 span {
+    color: #fff;
+}
+
+.introduction p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.7;
+    color: #fff;
+}
+
+#recherche {
+    margin-top: 30px;
+    width: 80%;
+    max-width: 550px;
+    padding: 16px 20px;
+    border: 1px solid #ddd;
+    border-radius: 90px;
+    font-size: 15px;
+    outline: none;
+}
+
+#recherche:focus {
+    border-color: black;
+}
+
+.trois_cadre {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.encadre {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: rgba(49, 98, 141, 0.267);
+    margin: 0;
+    padding: 25px;
+    border-radius: 90px;
+    width: 280px;
+    min-height: 50px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    border: 2px solid transparent;
+    transition: background-color 0.3s ease-in-out, border-color 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.encadre:hover {
+    background-color: rgba(25, 62, 95, 0.45);
+    border-color: rgba(255, 255, 255, 0.45);
+    transform: scale(1.11);
+    cursor: pointer;
+}
+
+.encadre_gras {
+    font-weight: bold;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    color: aliceblue;
+    align-items: flex-start;
+    text-align: left;
+}
+
+.encadre img {
+    padding: 15px;
+    border-radius: 15px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border: 2px solid rgba(255, 255, 255, 0.4);
+}
+
+.encadre_details{
+    opacity: 0;
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 101;
+    width: 80%;
+    height: 80%;
+    padding: 2%;
+    color: rgb(8, 35, 58);
+    background-color: #dce8f2;
+    border-radius: 15px;
+    box-shadow: 0px 10px 20px rgba(8, 35, 58, 0.25);
+    transition: all 0.25s ease-in-out;    
+}
+
+ /*contacter nous*/
+ .boite_contact {
+    position: fixed;
+    bottom: 25px;
+    right: 40px;
+    width: 40px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    z-index: 9999;
+    background: aliceblue;}
+
+.message{
+    background-color: black;
+}
+
+.click {
+    opacity: 1;
+    transition: all 0.25s ease-in-out;
+}
+.overlay{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(2px);
+    opacity: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: none;
+    transition:  ease-in-out all 0.25s;
+    z-index: 100;
+
+}
+
+
+
+
+
+
+.details{
+    opacity: 0;
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 101;
+    width: 80%;
+    height: 80%;
+    padding: 2%;
+    color: rgb(8, 35, 58);
+    background-color: #dce8f2;
+    border-radius: 15px;
+    box-shadow: 0px 10px 20px rgba(8, 35, 58, 0.25);
+    transition: all 0.25s ease-in-out;
+    overflow-y: scroll;
+
+}
+
+.details h1{
+    font-size: 35px;
+    text-align: center;
+    margin: 15px 0;
+}
+
+.boutonfermer{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: transparent;
+    border: none;
+    color: rgb(8, 35, 58);
+    font-size: 22px;
+    cursor: pointer;
+    padding: 5px 10px;
+    transition: all 0.3s ease-in-out;
+}
+
+.boutonfermer:hover{
+    color: #39658a;
+    background: transparent;
+    transform: scale(1.2);
+}

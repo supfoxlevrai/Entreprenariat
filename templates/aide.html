@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> Aide </title>
-    <link rel="stylesheet" href="../css/aide.css">
+    <link rel="stylesheet" href="/static/css/aide.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
@@ -12,14 +12,14 @@
 </head>
 <body>
 <div class="options click">
-    <img src="../assets/Logo_site.png" alt="Logo_site" class="logo" />
+    <img src="/static/assets/Logo_site.png" alt="Logo_site" class="logo" />
     <nav class="table">
-    <a href="accueil.html">Accueil</a>
-    <a href="fonctionnalite.html" >Fonctionnalités</a>
-    <a href="security.html"id="securite">Sécurité</a>
+    <a href="/">Accueil</a>
+    <a href="/fonctionnalite" >Fonctionnalités</a>
+    <a href="/security"id="securite">Sécurité</a>
     <a class="active" id="aide">Aide</a>
     </nav>
-    <button id="premium" onclick="window.location.href='accueil.html#premium_offre'">PREMIUM</button>
+    <button id="premium" onclick="window.location.href='/#premium_offre'">PREMIUM</button>
 </div>
 <div class="enveloppe">
     <main class="contenu">
@@ -45,33 +45,33 @@
     </div>
 <div class="trois_cadre click">
     <button id="compte_info" class="encadre">
-        <img src="../assets/compte.svg" alt="compte" width="40" height="40"/>
+        <img src="/static/assets/compte.svg" alt="compte" width="40" height="40"/>
         <p class="encadre_gras">Compte</p>
     </button>
     <button id="fonctionnalite_info" class="encadre">
-        <img src="../assets/fonctionnalite.svg" alt="fonctionnalite" width="40" height="40"/>
+        <img src="/static/assets/fonctionnalite.svg" alt="fonctionnalite" width="40" height="40"/>
         <p class="encadre_gras">Fonctionnalités</p>
     </button>
     <button id="securite_info" class="encadre">
-        <img src="../assets/securite.svg" alt="securite" width="40" height="40" id="icon_actualisation"/>
+        <img src="/static/assets/securite.svg" alt="securite" width="40" height="40" id="icon_actualisation"/>
         <p class="encadre_gras">Sécurité</p>
     </button>
     <button id="premium_info" class="encadre">
-        <img src="../assets/premium.svg" alt="premium_info" width="40" height="40" id="icon_actualisation"/>
+        <img src="/static/assets/premium.svg" alt="premium_info" width="40" height="40" id="icon_actualisation"/>
         <p class="encadre_gras">Premium</p>
     </button>
     <button id="synchro_info" class="encadre">
-        <img src="../assets/synchro.svg" alt="synchro" width="40" height="40"/>
+        <img src="/static/assets/synchro.svg" alt="synchro" width="40" height="40"/>
         <p class="encadre_gras">Synchronisation / sauvegarde</p>
     </button>
     <button id="assistance_info" class="encadre">
-        <img src="../assets/assistance.svg" alt="assistance" width="40" height="40"/>
+        <img src="/static/assets/assistance.svg" alt="assistance" width="40" height="40"/>
         <p class="encadre_gras">Assistance technique</p>
     </button>
 </div>
 
 <div class="boite_contact">
-    <img id="message" src="../assets/message.svg" alt="message" width="40" height="40"/>
+    <img id="message" src="/static/assets/message.svg" alt="message" width="40" height="40"/>
 </div>
 
 <div class="overlay"></div>
@@ -102,6 +102,6 @@
 </div>
 
 
-<script src="../js/aide.js"></script>
+<script src="/static/js/aide.js"></script>
 
 </body>

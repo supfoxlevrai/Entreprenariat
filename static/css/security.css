@@ -1,0 +1,312 @@
+/*ANIMATION*/
+@keyframes spin {
+  0% {
+    transform: rotate(0deg) scale(1) skew(0deg, 0deg);
+  }
+  20% {
+    /* Recul brutal avant de lancer la rotation */
+    transform: rotate(-45deg) scale(0.8) skew(10deg, -5deg);
+  }
+  50% {
+    /* Accélération violente avec étirement */
+    transform: rotate(220deg) scale(1.35) skew(-15deg, 10deg);
+  }
+  75% {
+    /* Dépassement de la cible (overshoot) et écrasement */
+    transform: rotate(410deg) scale(0.9) skew(5deg, -5deg);
+  }
+  100% {
+    /* Retour brusque à 360° pour boucler proprement */
+    transform: rotate(360deg) scale(1) skew(0deg, 0deg);
+  }
+}
+
+
+@keyframes secouer-cles {
+    0%, 30%, 100% {
+        transform: translateY(-50%) rotate(0deg);
+    }
+    6% {
+        transform: translateY(calc(-50% - 4px)) rotate(-12deg);
+    }
+    12% {
+        transform: translateY(calc(-50% - 2px)) rotate(10deg);
+    }
+    18% {
+        transform: translateY(calc(-50% - 3px)) rotate(-7deg);
+    }
+    24% {
+        transform: translateY(-50%) rotate(4deg);
+    }
+}
+
+/*Balise*/
+html{
+    background: linear-gradient(
+        to bottom,rgba(49, 98, 141, 0.79),white);
+    color: rgb(8, 35, 58);
+    user-select: none;
+    font-family: "Archivo Black", sans-serif;
+    min-height: 100%;
+}
+
+main{
+    display: flex; 
+    flex-direction: column; 
+    align-items: center;
+    gap: 15px;
+    padding: 10px;
+}
+
+
+
+/*
+Classe
+*/
+
+/*Logo*/
+
+.logo {
+    width: auto;
+    height: 120px;
+    max-width: 200px;
+    object-fit: contain;
+    display: block;
+    position: relative;
+    top: 15px;
+}
+
+
+/* barre de naviguation */
+nav{
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a{
+    padding: 10px 20px;
+    color: aliceblue;
+    border-radius: 25px;
+    transition: all 0.3s ease-in-out;
+    text-decoration: none;
+}
+
+nav a:hover{
+    background-color: rgba(255, 255, 255, 0.2);
+    cursor: pointer;
+}
+
+nav .active{
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Elements de la page principale */
+.options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+    padding: 0 12px;
+    margin: 0;
+    box-sizing: border-box;
+    font-size: 15px;
+    position: relative;
+    z-index: 10;
+}
+.options button {
+    background-color: rgb(255, 255, 255);
+    color: rgb(8, 35, 58);
+    padding: 15px 20px;
+    border-radius: 25px;
+    margin: 0;
+    cursor: pointer;
+    transition: all ease-in-out 0.3s;
+    border: none;
+    font-family: "Archivo Black", sans-serif;
+}
+
+.options button:hover {
+    background-color: rgba(231, 224, 224, 0.5);
+    color: aliceblue;
+}
+
+
+.securitE {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 120px 0 60px 0;
+}
+
+
+.securitE span {
+    font-size: clamp(4rem, 13vw, 10rem);
+    color: rgba(8, 35, 58, 0.14);
+    line-height: 0.9;
+    pointer-events: none;
+}
+
+
+
+.securitE {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    margin: 10px 0 35px;
+}
+
+#titre {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 215px;
+    margin: 0;
+}
+
+#titre h1 {
+    position: relative;
+    z-index: 1;
+    font-size: clamp(5rem, 8vw, 9rem);
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 400;
+
+    transform: scaleY(1.9) scaleX(1.2);
+
+    background: linear-gradient(
+        to right,
+        rgba(37, 82, 121, 0.2) 10%,
+        rgba(37, 82, 121, 0.8) 50%,
+        rgba(37, 82, 121, 0.2) 90%
+    );
+
+    background-clip: text;
+    color: transparent;
+    text-transform: uppercase;
+    letter-spacing: -6px;
+    line-height: 1;
+    margin: 0;
+}
+
+
+
+#titre img {
+    position: absolute;
+    width: 265px;
+    height: 265px;
+    right: 75%;
+    top: 50%;
+    transform: translateY(-50%);
+    animation: secouer-cles 2s ease-in-out infinite;
+}
+
+#titre img:hover {
+    animation-play-state: paused;
+    cursor: not-allowed;
+}
+
+.securitE p {
+    font-size: 1rem;
+    color: rgb(8, 35, 58);
+    opacity: 0.85;
+    margin: 8px 0 0;
+}
+
+
+.liste-garanties{
+    width: 100%; 
+    max-width: 820px; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 18px;
+}
+
+.liste-garanties article{
+    display: flex; 
+    align-items: center; 
+    gap: 22px; 
+    padding: 20px 28px; 
+    border-radius: 18px;
+    background-color: rgba(78, 114, 148, 0.45);
+}
+
+.icone{
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    border-radius: 14px;
+    width: 58px; 
+    height: 58px; 
+    flex-shrink: 0;
+    padding: 12px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    transition: background-color 0.3s ease-in-out, border-color 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.icone:hover{
+    background-color: rgba(104, 134, 160, 0.45);
+    border-color: rgba(255, 255, 255, 0.45);
+    transform: scale(1.11);
+    cursor: pointer;
+}
+
+.liste-garanties article h2{
+    color: #ffffff;
+    margin: 0 0 6px 0;
+}
+
+.liste-garanties article h2 p{
+    color: rgb(8, 35, 58);
+    margin: 0;
+}
+
+.engagement{
+    background-color: rgba(255, 255, 255, 0.78);
+    display: flex; 
+    align-items: center; 
+    gap: 20px; 
+    padding: 18px 32px;
+    max-width: 820px; 
+    width: 100%;
+    height: -100%;
+    border-radius: 999px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.engagement h2{
+    color: rgb(0, 0, 0);
+    margin: 0;
+}
+
+.engagement p{
+    color: rgb(8, 35, 58);
+    margin: 0 0 6px 0;
+}
+
+.engagement img:hover{
+    filter: drop-shadow(4px 4px 6px rgba(0, 0, 0, 0.5));
+    transform: rotate(360deg);
+}
+
+.p{
+    font-size: medium;
+}
+
+#separator{
+    height: 58px; 
+    border-left: 2px solid rgba(8, 35, 58, 0.25); 
+    padding-left: 20px;
+    height: 100px;         
+}
+
+.easter-egg{
+    animation: spin 1.2s ease-in-out;
+    filter: drop-shadow(4px 4px 6px rgba(0,0,0,0.9));
+}
