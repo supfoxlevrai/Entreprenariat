@@ -4,7 +4,7 @@
 ## 1. Objectifs du Projet & Cadre Entrepreneuriat
 
 Ce projet s'inscrit dans le cadre du module **Projets Entrepreneuriaux** (encadré par **Miveck Djona**). L'objectif est de se mettre dans la peau de fondateurs de startup afin de concevoir, développer et valider une solution numérique répondant à un besoin réel du monde étudiant.
-
+ 
 ### Objectifs pédagogiques et entrepreneuriaux
 
 - Faire émerger une idée à partir d'un problème concret rencontré au quotidien.
