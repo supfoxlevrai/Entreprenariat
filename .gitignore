@@ -28,3 +28,5 @@ replay_pid*
 .venv/
 uploads/*
 __pycache__/
+.DS_Store
+.venv/
