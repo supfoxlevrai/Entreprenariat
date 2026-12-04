@@ -8,7 +8,7 @@ Animation
 
 @keyframes bordure{
     0%{
-        border: 2px solid #8cb9d6;
+        border: 2px solid #b8cde0;
     }
 
     50%{
@@ -16,7 +16,7 @@ Animation
     }
 
     100%{
-        border: 2px solid #8cb9d6;
+        border: 2px solid #b8cde0;
     }
 }
 
@@ -244,7 +244,7 @@ nav .active{
 }
 
 .campus{
-    border: 2px solid #8cb9d6;
+    border: 2px solid #b8cde0;
 }
 
 .campus:hover{
@@ -614,14 +614,14 @@ Identifiants
 }
 
 .fenetre_connexion .lien_connexion {
-    color: #2563eb;
+    color: #4a779d;
     text-decoration: underline;
     cursor: pointer;
     transition: all 0.3s ease-in-out;
 }
 
 .fenetre_connexion .lien_connexion:hover {
-    color: #54c6e0;
+    color: #39658a;
 }
 
 .fenetre_connexion .formulaire_connexion {
@@ -648,7 +648,7 @@ Identifiants
     width: 100%;
     padding: 10px;
     border-radius: 5px;
-    border: 1px solid #8cb9d6;
+    border: 1px solid #b8cde0;
     outline: none;
     font-size: 14px;
     background-color: white;
@@ -658,7 +658,7 @@ Identifiants
 }
 
 .fenetre_connexion .champ_connexion input:focus {
-    border-color: #54c6e0;
+    border-color: #39658a;
 }
 
 .fenetre_connexion .options_connexion {
@@ -695,7 +695,7 @@ Identifiants
     padding: 12px 20px;
     border-radius: 5px;
     border: none;
-    background-color: #54c6e0;
+    background-color: #39658a;
     color: white;
     font-family: "Archivo Black", sans-serif;
     font-size: 14px;
@@ -704,13 +704,13 @@ Identifiants
 }
 
 .fenetre_connexion .bouton_connexion:hover {
-    background-color: #39658a;
+    background-color: #264966;
 }
 
 .fenetre_connexion .connexion_rapide {
     margin-top: 15px;
     padding-top: 15px;
-    border-top: 1px solid #8cb9d6;
+    border-top: 1px solid #b8cde0;
 }
 
 .fenetre_connexion .titre_rapide {
@@ -734,7 +734,7 @@ Identifiants
     gap: 8px;
     padding: 10px 15px;
     border-radius: 5px;
-    border: 1px solid #8cb9d6;
+    border: 1px solid #b8cde0;
     background-color: white;
     color: rgb(8, 35, 58);
     font-family: "Archivo Black", sans-serif;
